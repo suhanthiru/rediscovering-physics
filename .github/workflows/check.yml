@@ -10,11 +10,12 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
-      - run: python -m pip install -e '.[test]'
+      - run: python -m pip install -e '.[test,report]'
       - run: python -m pytest -q
       - run: python -m discovery orbit --seed 0
       - run: python -m discovery.audit
       - run: python -m discovery.archive
+      - run: python -m paper.check
   lean:
     runs-on: ubuntu-latest
     steps:
