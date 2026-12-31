@@ -22,6 +22,7 @@ jobs:
       - run: lake build
       - name: Reject proofs with undeclared dependencies
         run: |
+          set -euo pipefail
           lake env lean Audit.lean | tee audit.txt
-          test "$(grep -c '^.Physics\.' audit.txt)" = 18
+          test "$(grep -c '^.Physics\.' audit.txt)" = 25
           ! grep -E 'sorryAx|ofReduceBool|ofReduceNat' audit.txt

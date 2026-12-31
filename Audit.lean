@@ -18,3 +18,10 @@ import Physics
 #print axioms Physics.impact_complete
 #print axioms Physics.traffic_complete
 #print axioms Physics.open_complete
+#print axioms Physics.endpoint
+#print axioms Physics.rectangle
+#print axioms Physics.separate
+#print axioms Physics.reject_earth_1e_12
+#print axioms Physics.reject_earth_1e_7
+#print axioms Physics.reject_emb_1e_12
+#print axioms Physics.reject_emb_1e_7
