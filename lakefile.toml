@@ -1,0 +1,6 @@
+name = "RediscoveringPhysics"
+version = "0.1.0"
+defaultTargets = ["Physics"]
+
+[[lean_lib]]
+name = "Physics"
