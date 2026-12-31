@@ -674,3 +674,134 @@ th {
     font-size: 34px;
   }
 }
+.tworings {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 16px;
+}
+.road {
+  display: flex;
+  gap: 24px;
+  align-items: center;
+}
+.roadInfo h2 {
+  margin: 12px 0 6px;
+  font-family: var(--serif);
+  font-size: 28px;
+}
+.roadInfo small {
+  display: block;
+  margin-top: 7px;
+  font: 13px var(--mono);
+  color: #51635c;
+}
+.roadInfo p {
+  font-size: 17px;
+}
+.wheel {
+  position: relative;
+  width: min(54%, 226px);
+  flex-shrink: 0;
+  height: auto;
+  aspect-ratio: 1;
+}
+.wheel svg {
+  width: 100%;
+  height: 100%;
+}
+.wheel button,
+.wheel span {
+  position: absolute;
+  transform: translate(-50%, -50%);
+}
+.wheel span {
+  font: 600 20px var(--mono);
+  top: 50%;
+  left: 50%;
+  letter-spacing: 1px;
+}
+.wheel button {
+  width: 19%;
+  aspect-ratio: 1;
+  border-radius: 50%;
+  padding: 0;
+  font: 600 16px var(--mono);
+  background: #fffefa;
+  border: 1.5px solid var(--green);
+  color: var(--green);
+}
+.wheel button:hover {
+  box-shadow: 0 0 0 5px #acd4cb6b;
+}
+.wheel button[aria-pressed="true"] {
+  background: var(--green);
+  color: white;
+}
+#rightRoad .wheel button[aria-pressed="true"] {
+  background: var(--warm);
+  border-color: var(--warm);
+}
+.roadActions {
+  margin: 20px 0;
+  justify-content: start;
+  gap: 26px;
+  flex-wrap: wrap;
+}
+#stepRoad {
+  background: var(--green);
+  color: white;
+}
+#ticks {
+  flex: 1;
+  min-width: 95px;
+}
+#rings article.evidence p {
+  margin: 10px 0;
+  font-size: 15px;
+}
+@media (max-width: 1020px) {
+  .road {
+    gap: 10px;
+    padding: 14px;
+  }
+  .roadInfo h2 {
+    font-size: 22px;
+  }
+  .wheel span {
+    font-size: 15px;
+  }
+  .wheel button {
+    font-size: 14px;
+  }
+}
+@media (max-width: 760px) {
+  .tworings {
+    grid-template-columns: 1fr;
+    gap: 9px;
+  }
+  .wheel {
+    width: min(48%, 177px);
+  }
+  .road {
+    justify-content: space-around;
+    padding: 9px;
+  }
+  .roadInfo h2 {
+    font-size: 20px;
+  }
+  .roadInfo small {
+    font-size: 12px;
+  }
+  .roadActions {
+    gap: 9px;
+  }
+  .roadActions button {
+    padding: 9px;
+  }
+  nav a {
+    font-size: 12px;
+  }
+  nav {
+    gap: 8px;
+  }
+}

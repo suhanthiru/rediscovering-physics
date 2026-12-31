@@ -5,7 +5,7 @@ and open it locally. If GitHub shows the file as text, use its download
 button. The page needs JavaScript and BigInt support. All experiments
 work offline. Only the source links open external pages.
 
-## Three things to try
+## Four things to try
 
 **Test a law.** Try energy on a collision with variable restitution.
 It agrees with all four elastic observations. Find the counterexample.
@@ -29,6 +29,11 @@ complete model trials offline with `python -m discovery.archive`.
 daily levels and jump to either date of the contradiction. The chart rounds
 levels to six decimal places in ppm. [Exact endpoints](../results/ephemeris/summary.json)
 and the [Lean statements](../Physics/Ephemeris.lean) use rational arithmetic.
+
+**Traffic.** Advance two configurations by three steps. One repeats
+while the other has moved halfway around the ring. Toggle any site or
+switch to open boundaries. All states use the same [finite catalogue](../results/expanded/states.csv)
+checked against Lean. See [the cubic classification](../results/expanded/README.md).
 
 ## Rebuild and test
 

@@ -11,6 +11,7 @@ from statistics import mean
 from .archive import read
 from .certificates import verify_certificate
 from .ephemeris import load
+from .expanded import catalog
 from .horizons import TARGETS
 from .systems import SYSTEMS, initial
 
@@ -86,7 +87,7 @@ def payload():
         levels = [s.level for s in states]
         avg = mean(levels)
         sky[target]["ppm"] = [round(float((v - avg) * 10**6 / avg), 6) for v in levels]
-    return {"tasks": tasks(), "choices": choices(), "sky": sky}
+    return {"tasks": tasks(), "choices": choices(), "sky": sky, "states": catalog()}
 
 
 def render():
@@ -94,7 +95,7 @@ def render():
         "<", "\\u003c"
     )
     html = (ASSETS / "template.html").read_text(encoding="utf8")
-    for name in ("data", "style.css", "exact.js", "lab.js"):
+    for name in ("data", "style.css", "exact.js", "lab.js", "ring.js"):
         value = info if name == "data" else (ASSETS / name).read_text(encoding="utf8")
         marker = f"@@{name}@@"
         if html.count(marker) != 1:
@@ -116,7 +117,7 @@ def main():
         if html != OUT.read_text(encoding="utf8"):
             raise ValueError("Update the lab with python -m discovery.demo")
         print(
-            "All eight systems, 120 agent menus and 7,308 orbital values match the current evidence."
+            "All eight systems, 120 menus, 64 states and 7,308 orbital values match the evidence."
         )
     else:
         OUT.parent.mkdir(exist_ok=True)

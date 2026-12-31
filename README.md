@@ -14,8 +14,9 @@ Can an exact learner use that information? Can a language model?
 [![A proposed kinetic-energy law fits four collisions. A fifth collision with no rebound changes twice the energy from 2 to 4/3.](docs/experiment.png)](demo/README.md)
 
 Open [docs/index.html](docs/index.html) locally. Change the coefficients,
-try a different system, choose from the same candidates as Qwen, or inspect
-a pair of NASA/JPL dates that cannot share one angular-momentum level.
+try a different system, choose from the same candidates as Qwen, compare
+two traffic rings or inspect a pair of NASA/JPL dates that cannot share
+one angular-momentum level.
 The notebook runs offline.
 
 ## Findings

@@ -637,7 +637,7 @@ function orbitData(jump = false) {
     });
 }
 function route() {
-  const view = ["model", "sky"].includes(location.hash.slice(1))
+  const view = ["model", "sky", "rings"].includes(location.hash.slice(1))
     ? location.hash.slice(1)
     : "lab";
   document

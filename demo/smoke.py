@@ -111,9 +111,30 @@ def smoke(preview):
                     )
         element("#epoch").press("End")
         expect(element("#skyValue")).to_contain_text("2025-01-01")
+        element('nav a[href="#rings"]').click()
+        expect(element("#rings")).to_be_visible()
+        expect(element("#leftRoad")).to_contain_text("Period 3")
+        expect(element("#rightRoad")).to_contain_text("Period 6")
+        for _ in range(3):
+            element("#stepRoad").click()
+        expect(element("#leftRoad .wheel span")).to_have_text("100100")
+        expect(element("#rightRoad .wheel span")).not_to_have_text("101000")
+        element("#startOver").click()
+        element("#leftRoad button").first.click()
+        expect(element("#invariant")).to_contain_text("already distinguishes")
+        element("#edge").select_option("open_next")
+        element("#ticks").press("End")
+        expect(element("#leftRoad .wheel span")).to_have_text("000000")
+        expect(element("#rightRoad .wheel span")).to_have_text("000000")
+        assert page.evaluate("""() => DATA.states.every(r=>{
+          const x = [...r.state].map(Number);
+          const f = ring => x.map((v,i)=>v ?
+            (i<5?x[i+1]:ring?x[0]:0) : (i>0?x[i-1]:ring?x[5]:0)).join("");
+          return r.ring_next===f(true) && r.open_next===f(false);
+        })""")
         for w in [360, 820, 1300]:
             page.set_viewport_size({"width": w, "height": 800})
-            for route in ["lab", "model", "sky"]:
+            for route in ["lab", "model", "sky", "rings"]:
                 element(f'nav a[href="#{route}"]').click()
                 expect(element("#" + route)).to_be_visible()
                 assert page.evaluate(
@@ -123,7 +144,7 @@ def smoke(preview):
         assert all(r.startswith("file:") for r in requests), requests
         browser.close()
         print(
-            f"{len(cases)} coefficient tests, 24 presets, 120 menus and four orbital pairs passed."
+            f"{len(cases)} coefficient tests, 24 presets, 120 menus, four orbital pairs and 64 traffic states passed."
         )
 
 

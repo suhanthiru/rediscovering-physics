@@ -35,7 +35,7 @@
         >
         <nav aria-label="Experiments">
           <a href="#lab">Test a law</a><a href="#model">Model challenge</a
-          ><a href="#sky">Orbit data</a>
+          ><a href="#sky">Orbit data</a><a href="#rings">Traffic</a>
         </nav>
         <a
           class="paper"
@@ -142,8 +142,8 @@
           <article>
             <h2>Data shown to Qwen</h2>
             <p class="help">
-              Each column shows one transition. The anonymous features run
-              down the rows, in the same order as each proposal.
+              Each column shows one transition. The anonymous features run down
+              the rows, in the same order as each proposal.
             </p>
             <div class="scroll" id="changes"></div>
             <div id="choices"></div>
@@ -267,6 +267,75 @@
           </p>
         </details>
       </section>
+      <section id="rings" hidden>
+        <div class="headline">
+          <div>
+            <div class="meta">
+              Experiment 04 &nbsp; / &nbsp; Higher-degree laws
+            </div>
+            <h1>Same count, different futures</h1>
+            <p>
+              Each car advances one position clockwise if the next site is
+              empty. Change any site to start a new pair of experiments.
+            </p>
+          </div>
+          <label
+            >Boundary<select id="edge">
+              <option value="ring_next">Closed ring</option>
+              <option value="open_next">Exit after site f</option>
+            </select></label
+          >
+        </div>
+        <div class="tworings">
+          <article id="leftRoad" class="road"></article>
+          <article id="rightRoad" class="road"></article>
+        </div>
+        <div class="row roadActions">
+          <div class="pager">
+            <button id="startOver">Reset</button
+            ><button id="stepBack" aria-label="Previous step">←</button>
+            <button id="stepRoad">Next step →</button>
+          </div>
+          <label>Step <b id="tickCount">0</b></label
+          ><input
+            id="ticks"
+            type="range"
+            min="0"
+            max="12"
+            value="0"
+            aria-label="Number of parallel steps"
+          />
+        </div>
+        <article class="evidence">
+          <div id="invariant" aria-live="polite"></div>
+          <p class="help">
+            N counts cars. J adds occupied opposite pairs, consecutive triples
+            and alternating triples. On the closed ring the pair (N, J)
+            identifies one of nine components.
+          </p>
+          <a
+            href="https://github.com/suhanthiru/rediscovering-physics/blob/main/Physics/Traffic.lean"
+            >Read the Lean proof ↗</a
+          >
+        </article>
+        <details>
+          <summary>What makes degree three necessary?</summary>
+          <p>
+            The two starting states are 100100 and 101000. They have equal
+            counts. Every conserved quadratic agrees on these two states. The
+            cubic J takes different values. A finite proof over all 64 inputs
+            shows that every invariant factors through (N, J). With the boundary
+            open, every state drains within eleven ticks.
+          </p>
+          <p>
+            J = ad + be + cf + abc + bcd + cde + def + efa + fab + ace + bdf
+          </p>
+          <a
+            href="https://github.com/suhanthiru/rediscovering-physics/tree/main/results/expanded"
+            >See the algebra and state catalogue ↗</a
+          >
+        </details>
+      </section>
     </main>
     <footer class="wrap row">
       <span>Local experiment notebook &nbsp; / &nbsp; Suhanraj Thirumal</span
@@ -279,6 +348,7 @@
       const DATA = @@data@@;
       @@exact.js@@
       @@lab.js@@
+      @@ring.js@@
     </script>
   </body>
 </html>
