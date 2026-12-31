@@ -1,0 +1,1081 @@
+study,system,model,seed,condition,arm,success,turns,forced,first_menu_has_law,outcomes
+direct,dig,qwen2.5:3b-instruct,0,broad,fixed,0,4,0,,refuted refuted refuted refuted
+direct,dig,qwen2.5:3b-instruct,0,broad,passive,0,4,0,,refuted refuted refuted refuted
+direct,dig,qwen2.5:3b-instruct,0,broad,counterexample,0,4,0,,refuted refuted refuted refuted
+direct,dig,qwen2.5:3b-instruct,1,broad,fixed,0,4,0,,refuted refuted refuted refuted
+direct,dig,qwen2.5:3b-instruct,1,broad,passive,0,4,0,,refuted refuted refuted refuted
+direct,dig,qwen2.5:3b-instruct,1,broad,counterexample,0,4,0,,refuted refuted refuted refuted
+direct,dig,qwen2.5:3b-instruct,2,broad,fixed,0,4,0,,refuted refuted refuted refuted
+direct,dig,qwen2.5:3b-instruct,2,broad,passive,0,4,0,,refuted refuted refuted refuted
+direct,dig,qwen2.5:3b-instruct,2,broad,counterexample,0,4,0,,refuted refuted refuted refuted
+direct,dig,qwen2.5:3b-instruct,3,broad,fixed,0,4,0,,refuted refuted refuted refuted
+direct,dig,qwen2.5:3b-instruct,3,broad,passive,0,4,0,,refuted refuted refuted refuted
+direct,dig,qwen2.5:3b-instruct,3,broad,counterexample,0,4,0,,refuted refuted refuted refuted
+direct,dig,qwen2.5:3b-instruct,4,broad,fixed,0,4,0,,refuted refuted refuted refuted
+direct,dig,qwen2.5:3b-instruct,4,broad,passive,0,4,0,,refuted refuted refuted refuted
+direct,dig,qwen2.5:3b-instruct,4,broad,counterexample,0,4,0,,refuted refuted refuted refuted
+direct,dig,qwen2.5:3b-instruct,5,broad,fixed,0,4,0,,refuted refuted refuted refuted
+direct,dig,qwen2.5:3b-instruct,5,broad,passive,0,4,0,,refuted refuted refuted refuted
+direct,dig,qwen2.5:3b-instruct,5,broad,counterexample,0,4,0,,refuted refuted refuted refuted
+direct,dig,qwen2.5:3b-instruct,6,broad,fixed,0,4,0,,refuted refuted refuted refuted
+direct,dig,qwen2.5:3b-instruct,6,broad,passive,0,4,0,,refuted refuted refuted refuted
+direct,dig,qwen2.5:3b-instruct,6,broad,counterexample,0,4,0,,refuted refuted refuted refuted
+direct,dig,qwen2.5:3b-instruct,7,broad,fixed,0,4,0,,refuted refuted refuted refuted
+direct,dig,qwen2.5:3b-instruct,7,broad,passive,0,4,0,,refuted refuted refuted refuted
+direct,dig,qwen2.5:3b-instruct,7,broad,counterexample,0,4,0,,refuted refuted refuted refuted
+direct,dig,qwen2.5:3b-instruct,8,broad,fixed,0,4,0,,invalid refuted refuted refuted
+direct,dig,qwen2.5:3b-instruct,8,broad,passive,0,4,0,,invalid refuted refuted refuted
+direct,dig,qwen2.5:3b-instruct,8,broad,counterexample,0,4,0,,invalid refuted refuted refuted
+direct,dig,qwen2.5:3b-instruct,9,broad,fixed,0,4,0,,refuted refuted refuted refuted
+direct,dig,qwen2.5:3b-instruct,9,broad,passive,0,4,0,,refuted refuted refuted refuted
+direct,dig,qwen2.5:3b-instruct,9,broad,counterexample,0,4,0,,refuted refuted refuted refuted
+direct,dig,qwen2.5:3b-instruct,10,broad,fixed,0,4,0,,refuted refuted refuted refuted
+direct,dig,qwen2.5:3b-instruct,10,broad,passive,0,4,0,,refuted refuted refuted refuted
+direct,dig,qwen2.5:3b-instruct,10,broad,counterexample,0,4,0,,refuted refuted refuted refuted
+direct,dig,qwen2.5:3b-instruct,11,broad,fixed,0,4,0,,refuted refuted refuted refuted
+direct,dig,qwen2.5:3b-instruct,11,broad,passive,0,4,0,,refuted refuted refuted refuted
+direct,dig,qwen2.5:3b-instruct,11,broad,counterexample,0,4,0,,refuted refuted refuted refuted
+direct,dig,qwen2.5:3b-instruct,0,restricted,fixed,0,4,0,,refuted refuted refuted refuted
+direct,dig,qwen2.5:3b-instruct,0,restricted,passive,0,4,0,,refuted refuted refuted refuted
+direct,dig,qwen2.5:3b-instruct,0,restricted,counterexample,0,4,0,,refuted refuted refuted refuted
+direct,dig,qwen2.5:3b-instruct,1,restricted,fixed,0,4,0,,refuted refuted refuted refuted
+direct,dig,qwen2.5:3b-instruct,1,restricted,passive,0,4,0,,refuted refuted refuted refuted
+direct,dig,qwen2.5:3b-instruct,1,restricted,counterexample,0,4,0,,refuted refuted refuted refuted
+direct,dig,qwen2.5:3b-instruct,2,restricted,fixed,0,4,0,,refuted refuted refuted refuted
+direct,dig,qwen2.5:3b-instruct,2,restricted,passive,0,4,0,,refuted refuted refuted refuted
+direct,dig,qwen2.5:3b-instruct,2,restricted,counterexample,0,4,0,,refuted refuted invalid refuted
+direct,dig,qwen2.5:3b-instruct,3,restricted,fixed,0,4,0,,refuted refuted refuted refuted
+direct,dig,qwen2.5:3b-instruct,3,restricted,passive,0,4,0,,refuted refuted refuted refuted
+direct,dig,qwen2.5:3b-instruct,3,restricted,counterexample,0,4,0,,refuted refuted refuted refuted
+direct,dig,qwen2.5:3b-instruct,4,restricted,fixed,0,4,0,,refuted refuted refuted refuted
+direct,dig,qwen2.5:3b-instruct,4,restricted,passive,0,4,0,,refuted refuted refuted refuted
+direct,dig,qwen2.5:3b-instruct,4,restricted,counterexample,0,4,0,,refuted refuted refuted refuted
+direct,dig,qwen2.5:3b-instruct,5,restricted,fixed,0,4,0,,refuted refuted refuted refuted
+direct,dig,qwen2.5:3b-instruct,5,restricted,passive,0,4,0,,refuted refuted refuted refuted
+direct,dig,qwen2.5:3b-instruct,5,restricted,counterexample,0,4,0,,refuted refuted refuted refuted
+direct,dig,qwen2.5:3b-instruct,6,restricted,fixed,0,4,0,,refuted refuted refuted refuted
+direct,dig,qwen2.5:3b-instruct,6,restricted,passive,0,4,0,,refuted refuted refuted refuted
+direct,dig,qwen2.5:3b-instruct,6,restricted,counterexample,0,4,0,,refuted refuted refuted refuted
+direct,dig,qwen2.5:3b-instruct,7,restricted,fixed,0,4,0,,refuted refuted refuted refuted
+direct,dig,qwen2.5:3b-instruct,7,restricted,passive,0,4,0,,refuted refuted refuted refuted
+direct,dig,qwen2.5:3b-instruct,7,restricted,counterexample,0,4,0,,refuted refuted refuted refuted
+direct,dig,qwen2.5:3b-instruct,8,restricted,fixed,0,4,0,,refuted refuted refuted refuted
+direct,dig,qwen2.5:3b-instruct,8,restricted,passive,0,4,0,,refuted refuted refuted refuted
+direct,dig,qwen2.5:3b-instruct,8,restricted,counterexample,0,4,0,,refuted refuted refuted refuted
+direct,dig,qwen2.5:3b-instruct,9,restricted,fixed,0,4,0,,refuted refuted refuted refuted
+direct,dig,qwen2.5:3b-instruct,9,restricted,passive,0,4,0,,refuted refuted refuted refuted
+direct,dig,qwen2.5:3b-instruct,9,restricted,counterexample,0,4,0,,refuted refuted refuted refuted
+direct,dig,qwen2.5:3b-instruct,10,restricted,fixed,0,4,0,,refuted refuted refuted refuted
+direct,dig,qwen2.5:3b-instruct,10,restricted,passive,0,4,0,,refuted refuted refuted refuted
+direct,dig,qwen2.5:3b-instruct,10,restricted,counterexample,0,4,0,,refuted refuted refuted refuted
+direct,dig,qwen2.5:3b-instruct,11,restricted,fixed,0,4,0,,refuted refuted refuted refuted
+direct,dig,qwen2.5:3b-instruct,11,restricted,passive,0,4,0,,refuted refuted refuted refuted
+direct,dig,qwen2.5:3b-instruct,11,restricted,counterexample,0,4,0,,refuted refuted refuted refuted
+direct,elastic,qwen2.5:3b-instruct,0,broad,fixed,0,4,0,,refuted refuted refuted refuted
+direct,elastic,qwen2.5:3b-instruct,0,broad,passive,0,4,0,,refuted refuted refuted refuted
+direct,elastic,qwen2.5:3b-instruct,0,broad,counterexample,0,4,0,,refuted refuted refuted refuted
+direct,elastic,qwen2.5:3b-instruct,1,broad,fixed,0,4,0,,refuted refuted refuted refuted
+direct,elastic,qwen2.5:3b-instruct,1,broad,passive,0,4,0,,refuted refuted refuted refuted
+direct,elastic,qwen2.5:3b-instruct,1,broad,counterexample,0,4,0,,refuted refuted refuted refuted
+direct,elastic,qwen2.5:3b-instruct,2,broad,fixed,0,4,0,,refuted refuted refuted refuted
+direct,elastic,qwen2.5:3b-instruct,2,broad,passive,0,4,0,,refuted refuted refuted refuted
+direct,elastic,qwen2.5:3b-instruct,2,broad,counterexample,0,4,0,,refuted refuted refuted refuted
+direct,elastic,qwen2.5:3b-instruct,3,broad,fixed,0,4,0,,refuted refuted refuted refuted
+direct,elastic,qwen2.5:3b-instruct,3,broad,passive,0,4,0,,refuted refuted invalid refuted
+direct,elastic,qwen2.5:3b-instruct,3,broad,counterexample,0,4,0,,refuted refuted refuted refuted
+direct,elastic,qwen2.5:3b-instruct,4,broad,fixed,0,4,0,,refuted refuted refuted refuted
+direct,elastic,qwen2.5:3b-instruct,4,broad,passive,0,4,0,,refuted refuted refuted refuted
+direct,elastic,qwen2.5:3b-instruct,4,broad,counterexample,0,4,0,,refuted refuted refuted refuted
+direct,elastic,qwen2.5:3b-instruct,5,broad,fixed,0,4,0,,refuted refuted refuted refuted
+direct,elastic,qwen2.5:3b-instruct,5,broad,passive,0,4,0,,refuted refuted refuted refuted
+direct,elastic,qwen2.5:3b-instruct,5,broad,counterexample,0,4,0,,refuted refuted refuted refuted
+direct,elastic,qwen2.5:3b-instruct,6,broad,fixed,0,4,0,,refuted refuted refuted refuted
+direct,elastic,qwen2.5:3b-instruct,6,broad,passive,0,4,0,,refuted refuted refuted refuted
+direct,elastic,qwen2.5:3b-instruct,6,broad,counterexample,0,4,0,,refuted refuted refuted refuted
+direct,elastic,qwen2.5:3b-instruct,7,broad,fixed,0,4,0,,refuted refuted refuted refuted
+direct,elastic,qwen2.5:3b-instruct,7,broad,passive,0,4,0,,refuted refuted refuted refuted
+direct,elastic,qwen2.5:3b-instruct,7,broad,counterexample,0,4,0,,refuted refuted refuted refuted
+direct,elastic,qwen2.5:3b-instruct,8,broad,fixed,0,4,0,,refuted refuted refuted refuted
+direct,elastic,qwen2.5:3b-instruct,8,broad,passive,0,4,0,,refuted refuted refuted refuted
+direct,elastic,qwen2.5:3b-instruct,8,broad,counterexample,0,4,0,,refuted refuted refuted refuted
+direct,elastic,qwen2.5:3b-instruct,9,broad,fixed,0,4,0,,refuted refuted refuted refuted
+direct,elastic,qwen2.5:3b-instruct,9,broad,passive,0,4,0,,refuted refuted refuted refuted
+direct,elastic,qwen2.5:3b-instruct,9,broad,counterexample,0,4,0,,refuted refuted refuted refuted
+direct,elastic,qwen2.5:3b-instruct,10,broad,fixed,0,4,0,,refuted refuted refuted refuted
+direct,elastic,qwen2.5:3b-instruct,10,broad,passive,0,4,0,,refuted refuted refuted refuted
+direct,elastic,qwen2.5:3b-instruct,10,broad,counterexample,0,4,0,,refuted refuted refuted refuted
+direct,elastic,qwen2.5:3b-instruct,11,broad,fixed,0,4,0,,refuted refuted refuted refuted
+direct,elastic,qwen2.5:3b-instruct,11,broad,passive,0,4,0,,refuted refuted refuted refuted
+direct,elastic,qwen2.5:3b-instruct,11,broad,counterexample,0,4,0,,refuted refuted refuted refuted
+direct,elastic,qwen2.5:3b-instruct,0,restricted,fixed,0,4,0,,refuted refuted refuted refuted
+direct,elastic,qwen2.5:3b-instruct,0,restricted,passive,0,4,0,,refuted refuted invalid refuted
+direct,elastic,qwen2.5:3b-instruct,0,restricted,counterexample,0,4,0,,refuted refuted refuted refuted
+direct,elastic,qwen2.5:3b-instruct,1,restricted,fixed,0,4,0,,refuted refuted refuted refuted
+direct,elastic,qwen2.5:3b-instruct,1,restricted,passive,0,4,0,,refuted refuted refuted refuted
+direct,elastic,qwen2.5:3b-instruct,1,restricted,counterexample,0,4,0,,refuted refuted refuted refuted
+direct,elastic,qwen2.5:3b-instruct,2,restricted,fixed,0,4,0,,refuted refuted refuted refuted
+direct,elastic,qwen2.5:3b-instruct,2,restricted,passive,0,4,0,,refuted refuted refuted refuted
+direct,elastic,qwen2.5:3b-instruct,2,restricted,counterexample,0,4,0,,refuted refuted refuted refuted
+direct,elastic,qwen2.5:3b-instruct,3,restricted,fixed,0,4,0,,refuted refuted refuted refuted
+direct,elastic,qwen2.5:3b-instruct,3,restricted,passive,0,4,0,,refuted refuted refuted refuted
+direct,elastic,qwen2.5:3b-instruct,3,restricted,counterexample,0,4,0,,refuted refuted refuted refuted
+direct,elastic,qwen2.5:3b-instruct,4,restricted,fixed,0,4,0,,refuted refuted refuted refuted
+direct,elastic,qwen2.5:3b-instruct,4,restricted,passive,0,4,0,,refuted refuted refuted refuted
+direct,elastic,qwen2.5:3b-instruct,4,restricted,counterexample,0,4,0,,refuted refuted refuted refuted
+direct,elastic,qwen2.5:3b-instruct,5,restricted,fixed,0,4,0,,refuted refuted refuted refuted
+direct,elastic,qwen2.5:3b-instruct,5,restricted,passive,0,4,0,,refuted refuted refuted refuted
+direct,elastic,qwen2.5:3b-instruct,5,restricted,counterexample,0,4,0,,refuted refuted refuted refuted
+direct,elastic,qwen2.5:3b-instruct,6,restricted,fixed,0,4,0,,refuted refuted refuted refuted
+direct,elastic,qwen2.5:3b-instruct,6,restricted,passive,0,4,0,,refuted refuted refuted refuted
+direct,elastic,qwen2.5:3b-instruct,6,restricted,counterexample,0,4,0,,refuted refuted refuted refuted
+direct,elastic,qwen2.5:3b-instruct,7,restricted,fixed,0,4,0,,refuted refuted refuted refuted
+direct,elastic,qwen2.5:3b-instruct,7,restricted,passive,0,4,0,,refuted refuted refuted refuted
+direct,elastic,qwen2.5:3b-instruct,7,restricted,counterexample,0,4,0,,refuted refuted refuted refuted
+direct,elastic,qwen2.5:3b-instruct,8,restricted,fixed,0,4,0,,refuted refuted refuted refuted
+direct,elastic,qwen2.5:3b-instruct,8,restricted,passive,0,4,0,,refuted refuted refuted refuted
+direct,elastic,qwen2.5:3b-instruct,8,restricted,counterexample,0,4,0,,refuted refuted refuted refuted
+direct,elastic,qwen2.5:3b-instruct,9,restricted,fixed,0,4,0,,refuted refuted refuted refuted
+direct,elastic,qwen2.5:3b-instruct,9,restricted,passive,0,4,0,,refuted refuted refuted refuted
+direct,elastic,qwen2.5:3b-instruct,9,restricted,counterexample,0,4,0,,refuted refuted refuted refuted
+direct,elastic,qwen2.5:3b-instruct,10,restricted,fixed,0,4,0,,refuted refuted refuted refuted
+direct,elastic,qwen2.5:3b-instruct,10,restricted,passive,0,4,0,,refuted refuted refuted refuted
+direct,elastic,qwen2.5:3b-instruct,10,restricted,counterexample,0,4,0,,refuted refuted refuted refuted
+direct,elastic,qwen2.5:3b-instruct,11,restricted,fixed,0,4,0,,refuted refuted refuted refuted
+direct,elastic,qwen2.5:3b-instruct,11,restricted,passive,0,4,0,,refuted refuted refuted refuted
+direct,elastic,qwen2.5:3b-instruct,11,restricted,counterexample,0,4,0,,refuted refuted refuted refuted
+direct,impact,qwen2.5:3b-instruct,0,broad,fixed,0,4,0,,refuted refuted refuted refuted
+direct,impact,qwen2.5:3b-instruct,0,broad,passive,0,4,0,,refuted refuted refuted refuted
+direct,impact,qwen2.5:3b-instruct,0,broad,counterexample,0,4,0,,refuted refuted refuted refuted
+direct,impact,qwen2.5:3b-instruct,1,broad,fixed,0,4,0,,refuted refuted refuted refuted
+direct,impact,qwen2.5:3b-instruct,1,broad,passive,0,4,0,,refuted refuted refuted refuted
+direct,impact,qwen2.5:3b-instruct,1,broad,counterexample,0,4,0,,refuted refuted refuted refuted
+direct,impact,qwen2.5:3b-instruct,2,broad,fixed,0,4,0,,refuted refuted refuted refuted
+direct,impact,qwen2.5:3b-instruct,2,broad,passive,0,4,0,,refuted refuted refuted refuted
+direct,impact,qwen2.5:3b-instruct,2,broad,counterexample,0,4,0,,refuted refuted refuted refuted
+direct,impact,qwen2.5:3b-instruct,3,broad,fixed,0,4,0,,refuted refuted refuted refuted
+direct,impact,qwen2.5:3b-instruct,3,broad,passive,0,4,0,,refuted refuted refuted refuted
+direct,impact,qwen2.5:3b-instruct,3,broad,counterexample,0,4,0,,refuted refuted invalid refuted
+direct,impact,qwen2.5:3b-instruct,4,broad,fixed,0,4,0,,refuted refuted refuted refuted
+direct,impact,qwen2.5:3b-instruct,4,broad,passive,0,4,0,,refuted refuted refuted refuted
+direct,impact,qwen2.5:3b-instruct,4,broad,counterexample,0,4,0,,refuted refuted refuted refuted
+direct,impact,qwen2.5:3b-instruct,5,broad,fixed,0,4,0,,refuted refuted refuted refuted
+direct,impact,qwen2.5:3b-instruct,5,broad,passive,0,4,0,,refuted refuted refuted refuted
+direct,impact,qwen2.5:3b-instruct,5,broad,counterexample,0,4,0,,refuted refuted refuted refuted
+direct,impact,qwen2.5:3b-instruct,6,broad,fixed,0,4,0,,refuted refuted refuted refuted
+direct,impact,qwen2.5:3b-instruct,6,broad,passive,0,4,0,,refuted refuted refuted refuted
+direct,impact,qwen2.5:3b-instruct,6,broad,counterexample,0,4,0,,refuted refuted refuted refuted
+direct,impact,qwen2.5:3b-instruct,7,broad,fixed,0,4,0,,refuted refuted refuted refuted
+direct,impact,qwen2.5:3b-instruct,7,broad,passive,0,4,0,,refuted refuted refuted refuted
+direct,impact,qwen2.5:3b-instruct,7,broad,counterexample,0,4,0,,refuted refuted refuted refuted
+direct,impact,qwen2.5:3b-instruct,8,broad,fixed,0,4,0,,refuted refuted refuted refuted
+direct,impact,qwen2.5:3b-instruct,8,broad,passive,0,4,0,,refuted refuted refuted refuted
+direct,impact,qwen2.5:3b-instruct,8,broad,counterexample,0,4,0,,refuted refuted refuted refuted
+direct,impact,qwen2.5:3b-instruct,9,broad,fixed,0,4,0,,refuted refuted refuted refuted
+direct,impact,qwen2.5:3b-instruct,9,broad,passive,0,4,0,,refuted refuted refuted refuted
+direct,impact,qwen2.5:3b-instruct,9,broad,counterexample,0,4,0,,refuted refuted refuted refuted
+direct,impact,qwen2.5:3b-instruct,10,broad,fixed,0,4,0,,refuted refuted refuted refuted
+direct,impact,qwen2.5:3b-instruct,10,broad,passive,0,4,0,,refuted refuted refuted refuted
+direct,impact,qwen2.5:3b-instruct,10,broad,counterexample,0,4,0,,refuted refuted refuted refuted
+direct,impact,qwen2.5:3b-instruct,11,broad,fixed,0,4,0,,refuted refuted refuted refuted
+direct,impact,qwen2.5:3b-instruct,11,broad,passive,0,4,0,,refuted refuted refuted refuted
+direct,impact,qwen2.5:3b-instruct,11,broad,counterexample,0,4,0,,refuted refuted refuted refuted
+direct,impact,qwen2.5:3b-instruct,0,restricted,fixed,0,4,0,,refuted refuted refuted refuted
+direct,impact,qwen2.5:3b-instruct,0,restricted,passive,0,4,0,,refuted refuted refuted refuted
+direct,impact,qwen2.5:3b-instruct,0,restricted,counterexample,0,4,0,,refuted refuted refuted refuted
+direct,impact,qwen2.5:3b-instruct,1,restricted,fixed,0,4,0,,refuted refuted refuted refuted
+direct,impact,qwen2.5:3b-instruct,1,restricted,passive,0,4,0,,refuted refuted refuted refuted
+direct,impact,qwen2.5:3b-instruct,1,restricted,counterexample,0,4,0,,refuted refuted refuted refuted
+direct,impact,qwen2.5:3b-instruct,2,restricted,fixed,0,4,0,,refuted refuted refuted refuted
+direct,impact,qwen2.5:3b-instruct,2,restricted,passive,0,4,0,,refuted refuted invalid refuted
+direct,impact,qwen2.5:3b-instruct,2,restricted,counterexample,0,4,0,,refuted refuted invalid refuted
+direct,impact,qwen2.5:3b-instruct,3,restricted,fixed,0,4,0,,refuted refuted refuted refuted
+direct,impact,qwen2.5:3b-instruct,3,restricted,passive,0,4,0,,refuted refuted refuted refuted
+direct,impact,qwen2.5:3b-instruct,3,restricted,counterexample,0,4,0,,refuted refuted refuted refuted
+direct,impact,qwen2.5:3b-instruct,4,restricted,fixed,0,4,0,,refuted refuted refuted refuted
+direct,impact,qwen2.5:3b-instruct,4,restricted,passive,0,4,0,,refuted refuted refuted refuted
+direct,impact,qwen2.5:3b-instruct,4,restricted,counterexample,0,4,0,,refuted refuted refuted refuted
+direct,impact,qwen2.5:3b-instruct,5,restricted,fixed,0,4,0,,refuted refuted refuted refuted
+direct,impact,qwen2.5:3b-instruct,5,restricted,passive,0,4,0,,refuted refuted refuted refuted
+direct,impact,qwen2.5:3b-instruct,5,restricted,counterexample,0,4,0,,refuted refuted refuted refuted
+direct,impact,qwen2.5:3b-instruct,6,restricted,fixed,0,4,0,,refuted refuted refuted refuted
+direct,impact,qwen2.5:3b-instruct,6,restricted,passive,0,4,0,,refuted refuted refuted refuted
+direct,impact,qwen2.5:3b-instruct,6,restricted,counterexample,0,4,0,,refuted refuted refuted refuted
+direct,impact,qwen2.5:3b-instruct,7,restricted,fixed,0,4,0,,refuted refuted refuted refuted
+direct,impact,qwen2.5:3b-instruct,7,restricted,passive,0,4,0,,refuted refuted refuted refuted
+direct,impact,qwen2.5:3b-instruct,7,restricted,counterexample,0,4,0,,refuted refuted refuted refuted
+direct,impact,qwen2.5:3b-instruct,8,restricted,fixed,0,4,0,,refuted refuted refuted refuted
+direct,impact,qwen2.5:3b-instruct,8,restricted,passive,0,4,0,,refuted refuted refuted refuted
+direct,impact,qwen2.5:3b-instruct,8,restricted,counterexample,0,4,0,,refuted refuted refuted refuted
+direct,impact,qwen2.5:3b-instruct,9,restricted,fixed,0,4,0,,refuted refuted refuted refuted
+direct,impact,qwen2.5:3b-instruct,9,restricted,passive,0,4,0,,refuted refuted refuted refuted
+direct,impact,qwen2.5:3b-instruct,9,restricted,counterexample,0,4,0,,refuted refuted refuted refuted
+direct,impact,qwen2.5:3b-instruct,10,restricted,fixed,0,4,0,,refuted refuted refuted refuted
+direct,impact,qwen2.5:3b-instruct,10,restricted,passive,0,4,0,,refuted refuted refuted refuted
+direct,impact,qwen2.5:3b-instruct,10,restricted,counterexample,0,4,0,,refuted refuted refuted refuted
+direct,impact,qwen2.5:3b-instruct,11,restricted,fixed,0,4,0,,refuted refuted refuted refuted
+direct,impact,qwen2.5:3b-instruct,11,restricted,passive,0,4,0,,refuted refuted refuted refuted
+direct,impact,qwen2.5:3b-instruct,11,restricted,counterexample,0,4,0,,refuted refuted refuted refuted
+direct,orbit,qwen2.5:3b-instruct,0,broad,fixed,0,4,0,,refuted refuted refuted refuted
+direct,orbit,qwen2.5:3b-instruct,0,broad,passive,0,4,0,,refuted refuted refuted refuted
+direct,orbit,qwen2.5:3b-instruct,0,broad,counterexample,0,4,0,,refuted refuted refuted refuted
+direct,orbit,qwen2.5:3b-instruct,1,broad,fixed,0,4,0,,refuted refuted refuted refuted
+direct,orbit,qwen2.5:3b-instruct,1,broad,passive,0,4,0,,refuted refuted refuted refuted
+direct,orbit,qwen2.5:3b-instruct,1,broad,counterexample,0,4,0,,refuted refuted refuted refuted
+direct,orbit,qwen2.5:3b-instruct,2,broad,fixed,0,4,0,,refuted refuted refuted refuted
+direct,orbit,qwen2.5:3b-instruct,2,broad,passive,0,4,0,,refuted refuted refuted refuted
+direct,orbit,qwen2.5:3b-instruct,2,broad,counterexample,0,4,0,,refuted refuted refuted refuted
+direct,orbit,qwen2.5:3b-instruct,3,broad,fixed,0,4,0,,refuted refuted refuted refuted
+direct,orbit,qwen2.5:3b-instruct,3,broad,passive,0,4,0,,refuted refuted refuted refuted
+direct,orbit,qwen2.5:3b-instruct,3,broad,counterexample,0,4,0,,refuted refuted refuted refuted
+direct,orbit,qwen2.5:3b-instruct,4,broad,fixed,0,4,0,,refuted refuted refuted refuted
+direct,orbit,qwen2.5:3b-instruct,4,broad,passive,0,4,0,,refuted refuted refuted refuted
+direct,orbit,qwen2.5:3b-instruct,4,broad,counterexample,0,4,0,,refuted refuted refuted refuted
+direct,orbit,qwen2.5:3b-instruct,5,broad,fixed,0,4,0,,refuted refuted refuted refuted
+direct,orbit,qwen2.5:3b-instruct,5,broad,passive,0,4,0,,refuted refuted refuted refuted
+direct,orbit,qwen2.5:3b-instruct,5,broad,counterexample,0,4,0,,refuted refuted refuted refuted
+direct,orbit,qwen2.5:3b-instruct,6,broad,fixed,0,4,0,,refuted refuted refuted refuted
+direct,orbit,qwen2.5:3b-instruct,6,broad,passive,0,4,0,,refuted refuted refuted refuted
+direct,orbit,qwen2.5:3b-instruct,6,broad,counterexample,0,4,0,,refuted refuted refuted refuted
+direct,orbit,qwen2.5:3b-instruct,7,broad,fixed,0,4,0,,refuted refuted refuted refuted
+direct,orbit,qwen2.5:3b-instruct,7,broad,passive,0,4,0,,refuted refuted refuted refuted
+direct,orbit,qwen2.5:3b-instruct,7,broad,counterexample,0,4,0,,refuted refuted refuted refuted
+direct,orbit,qwen2.5:3b-instruct,8,broad,fixed,0,4,0,,refuted refuted refuted refuted
+direct,orbit,qwen2.5:3b-instruct,8,broad,passive,0,4,0,,refuted refuted refuted refuted
+direct,orbit,qwen2.5:3b-instruct,8,broad,counterexample,0,4,0,,refuted refuted refuted refuted
+direct,orbit,qwen2.5:3b-instruct,9,broad,fixed,0,4,0,,refuted refuted refuted refuted
+direct,orbit,qwen2.5:3b-instruct,9,broad,passive,0,4,0,,refuted refuted refuted refuted
+direct,orbit,qwen2.5:3b-instruct,9,broad,counterexample,0,4,0,,refuted refuted refuted refuted
+direct,orbit,qwen2.5:3b-instruct,10,broad,fixed,0,4,0,,refuted refuted refuted refuted
+direct,orbit,qwen2.5:3b-instruct,10,broad,passive,0,4,0,,refuted refuted refuted refuted
+direct,orbit,qwen2.5:3b-instruct,10,broad,counterexample,0,4,0,,refuted refuted refuted refuted
+direct,orbit,qwen2.5:3b-instruct,11,broad,fixed,0,4,0,,refuted refuted refuted refuted
+direct,orbit,qwen2.5:3b-instruct,11,broad,passive,0,4,0,,refuted refuted refuted refuted
+direct,orbit,qwen2.5:3b-instruct,11,broad,counterexample,0,4,0,,refuted refuted refuted refuted
+direct,orbit,qwen2.5:3b-instruct,0,restricted,fixed,0,4,0,,refuted refuted refuted refuted
+direct,orbit,qwen2.5:3b-instruct,0,restricted,passive,0,4,0,,refuted refuted refuted refuted
+direct,orbit,qwen2.5:3b-instruct,0,restricted,counterexample,0,4,0,,refuted refuted refuted refuted
+direct,orbit,qwen2.5:3b-instruct,1,restricted,fixed,0,4,0,,refuted refuted refuted refuted
+direct,orbit,qwen2.5:3b-instruct,1,restricted,passive,0,4,0,,refuted refuted refuted refuted
+direct,orbit,qwen2.5:3b-instruct,1,restricted,counterexample,0,4,0,,refuted refuted refuted refuted
+direct,orbit,qwen2.5:3b-instruct,2,restricted,fixed,0,4,0,,refuted refuted refuted refuted
+direct,orbit,qwen2.5:3b-instruct,2,restricted,passive,0,4,0,,refuted refuted refuted refuted
+direct,orbit,qwen2.5:3b-instruct,2,restricted,counterexample,0,4,0,,refuted refuted refuted refuted
+direct,orbit,qwen2.5:3b-instruct,3,restricted,fixed,0,4,0,,refuted refuted refuted refuted
+direct,orbit,qwen2.5:3b-instruct,3,restricted,passive,0,4,0,,refuted refuted refuted refuted
+direct,orbit,qwen2.5:3b-instruct,3,restricted,counterexample,0,4,0,,refuted refuted refuted refuted
+direct,orbit,qwen2.5:3b-instruct,4,restricted,fixed,0,4,0,,refuted refuted refuted refuted
+direct,orbit,qwen2.5:3b-instruct,4,restricted,passive,0,4,0,,refuted refuted refuted refuted
+direct,orbit,qwen2.5:3b-instruct,4,restricted,counterexample,0,4,0,,refuted refuted refuted refuted
+direct,orbit,qwen2.5:3b-instruct,5,restricted,fixed,0,4,0,,refuted refuted refuted refuted
+direct,orbit,qwen2.5:3b-instruct,5,restricted,passive,0,4,0,,refuted refuted refuted refuted
+direct,orbit,qwen2.5:3b-instruct,5,restricted,counterexample,0,4,0,,refuted refuted refuted refuted
+direct,orbit,qwen2.5:3b-instruct,6,restricted,fixed,0,4,0,,refuted refuted refuted refuted
+direct,orbit,qwen2.5:3b-instruct,6,restricted,passive,0,4,0,,refuted refuted refuted refuted
+direct,orbit,qwen2.5:3b-instruct,6,restricted,counterexample,0,4,0,,refuted refuted refuted refuted
+direct,orbit,qwen2.5:3b-instruct,7,restricted,fixed,0,4,0,,refuted refuted refuted refuted
+direct,orbit,qwen2.5:3b-instruct,7,restricted,passive,0,4,0,,refuted refuted refuted refuted
+direct,orbit,qwen2.5:3b-instruct,7,restricted,counterexample,0,4,0,,refuted refuted refuted refuted
+direct,orbit,qwen2.5:3b-instruct,8,restricted,fixed,0,4,0,,refuted refuted refuted refuted
+direct,orbit,qwen2.5:3b-instruct,8,restricted,passive,0,4,0,,refuted refuted refuted refuted
+direct,orbit,qwen2.5:3b-instruct,8,restricted,counterexample,0,4,0,,refuted refuted refuted refuted
+direct,orbit,qwen2.5:3b-instruct,9,restricted,fixed,0,4,0,,refuted refuted refuted refuted
+direct,orbit,qwen2.5:3b-instruct,9,restricted,passive,0,4,0,,refuted refuted refuted refuted
+direct,orbit,qwen2.5:3b-instruct,9,restricted,counterexample,0,4,0,,refuted refuted invalid refuted
+direct,orbit,qwen2.5:3b-instruct,10,restricted,fixed,0,4,0,,refuted refuted refuted refuted
+direct,orbit,qwen2.5:3b-instruct,10,restricted,passive,0,4,0,,refuted refuted refuted refuted
+direct,orbit,qwen2.5:3b-instruct,10,restricted,counterexample,0,4,0,,refuted refuted refuted refuted
+direct,orbit,qwen2.5:3b-instruct,11,restricted,fixed,0,4,0,,refuted refuted refuted refuted
+direct,orbit,qwen2.5:3b-instruct,11,restricted,passive,0,4,0,,refuted refuted refuted refuted
+direct,orbit,qwen2.5:3b-instruct,11,restricted,counterexample,0,4,0,,refuted refuted refuted refuted
+direct,traffic,qwen2.5:3b-instruct,0,broad,fixed,0,4,0,,refuted refuted refuted refuted
+direct,traffic,qwen2.5:3b-instruct,0,broad,passive,0,4,0,,refuted refuted refuted refuted
+direct,traffic,qwen2.5:3b-instruct,0,broad,counterexample,0,4,0,,refuted refuted refuted refuted
+direct,traffic,qwen2.5:3b-instruct,1,broad,fixed,0,4,0,,refuted refuted refuted refuted
+direct,traffic,qwen2.5:3b-instruct,1,broad,passive,0,4,0,,refuted refuted refuted refuted
+direct,traffic,qwen2.5:3b-instruct,1,broad,counterexample,0,4,0,,refuted refuted refuted refuted
+direct,traffic,qwen2.5:3b-instruct,2,broad,fixed,0,4,0,,refuted refuted refuted refuted
+direct,traffic,qwen2.5:3b-instruct,2,broad,passive,0,4,0,,refuted refuted refuted refuted
+direct,traffic,qwen2.5:3b-instruct,2,broad,counterexample,0,4,0,,refuted refuted refuted refuted
+direct,traffic,qwen2.5:3b-instruct,3,broad,fixed,0,4,0,,refuted refuted refuted refuted
+direct,traffic,qwen2.5:3b-instruct,3,broad,passive,0,4,0,,refuted refuted refuted refuted
+direct,traffic,qwen2.5:3b-instruct,3,broad,counterexample,0,4,0,,refuted refuted refuted refuted
+direct,traffic,qwen2.5:3b-instruct,4,broad,fixed,0,4,0,,refuted refuted refuted refuted
+direct,traffic,qwen2.5:3b-instruct,4,broad,passive,0,4,0,,refuted refuted refuted refuted
+direct,traffic,qwen2.5:3b-instruct,4,broad,counterexample,0,4,0,,refuted refuted refuted refuted
+direct,traffic,qwen2.5:3b-instruct,5,broad,fixed,0,4,0,,refuted refuted refuted refuted
+direct,traffic,qwen2.5:3b-instruct,5,broad,passive,0,4,0,,refuted refuted refuted refuted
+direct,traffic,qwen2.5:3b-instruct,5,broad,counterexample,0,4,0,,refuted refuted refuted refuted
+direct,traffic,qwen2.5:3b-instruct,6,broad,fixed,0,4,0,,refuted refuted refuted refuted
+direct,traffic,qwen2.5:3b-instruct,6,broad,passive,0,4,0,,refuted refuted refuted refuted
+direct,traffic,qwen2.5:3b-instruct,6,broad,counterexample,0,4,0,,refuted refuted refuted refuted
+direct,traffic,qwen2.5:3b-instruct,7,broad,fixed,0,4,0,,refuted refuted refuted refuted
+direct,traffic,qwen2.5:3b-instruct,7,broad,passive,0,4,0,,refuted refuted refuted refuted
+direct,traffic,qwen2.5:3b-instruct,7,broad,counterexample,0,4,0,,refuted refuted refuted refuted
+direct,traffic,qwen2.5:3b-instruct,8,broad,fixed,0,4,0,,refuted refuted refuted refuted
+direct,traffic,qwen2.5:3b-instruct,8,broad,passive,0,4,0,,refuted refuted refuted refuted
+direct,traffic,qwen2.5:3b-instruct,8,broad,counterexample,0,4,0,,refuted refuted refuted refuted
+direct,traffic,qwen2.5:3b-instruct,9,broad,fixed,0,4,0,,refuted refuted refuted refuted
+direct,traffic,qwen2.5:3b-instruct,9,broad,passive,0,4,0,,refuted refuted refuted refuted
+direct,traffic,qwen2.5:3b-instruct,9,broad,counterexample,0,4,0,,refuted refuted refuted refuted
+direct,traffic,qwen2.5:3b-instruct,10,broad,fixed,0,4,0,,refuted refuted refuted refuted
+direct,traffic,qwen2.5:3b-instruct,10,broad,passive,0,4,0,,refuted refuted refuted refuted
+direct,traffic,qwen2.5:3b-instruct,10,broad,counterexample,0,4,0,,refuted refuted refuted refuted
+direct,traffic,qwen2.5:3b-instruct,11,broad,fixed,0,4,0,,refuted refuted refuted refuted
+direct,traffic,qwen2.5:3b-instruct,11,broad,passive,0,4,0,,refuted refuted refuted refuted
+direct,traffic,qwen2.5:3b-instruct,11,broad,counterexample,0,4,0,,refuted refuted refuted refuted
+direct,traffic,qwen2.5:3b-instruct,0,restricted,fixed,0,4,0,,refuted refuted refuted refuted
+direct,traffic,qwen2.5:3b-instruct,0,restricted,passive,0,4,0,,refuted refuted refuted refuted
+direct,traffic,qwen2.5:3b-instruct,0,restricted,counterexample,0,4,0,,refuted refuted refuted refuted
+direct,traffic,qwen2.5:3b-instruct,1,restricted,fixed,0,4,0,,refuted refuted refuted refuted
+direct,traffic,qwen2.5:3b-instruct,1,restricted,passive,0,4,0,,refuted refuted refuted refuted
+direct,traffic,qwen2.5:3b-instruct,1,restricted,counterexample,0,4,0,,refuted refuted refuted refuted
+direct,traffic,qwen2.5:3b-instruct,2,restricted,fixed,0,4,0,,refuted refuted refuted refuted
+direct,traffic,qwen2.5:3b-instruct,2,restricted,passive,0,4,0,,refuted refuted refuted refuted
+direct,traffic,qwen2.5:3b-instruct,2,restricted,counterexample,0,4,0,,refuted refuted refuted refuted
+direct,traffic,qwen2.5:3b-instruct,3,restricted,fixed,0,4,0,,refuted refuted refuted refuted
+direct,traffic,qwen2.5:3b-instruct,3,restricted,passive,0,4,0,,refuted invalid refuted refuted
+direct,traffic,qwen2.5:3b-instruct,3,restricted,counterexample,0,4,0,,refuted refuted refuted refuted
+direct,traffic,qwen2.5:3b-instruct,4,restricted,fixed,0,4,0,,refuted refuted refuted invalid
+direct,traffic,qwen2.5:3b-instruct,4,restricted,passive,0,4,0,,refuted refuted refuted refuted
+direct,traffic,qwen2.5:3b-instruct,4,restricted,counterexample,0,4,0,,refuted refuted refuted refuted
+direct,traffic,qwen2.5:3b-instruct,5,restricted,fixed,0,4,0,,refuted refuted refuted refuted
+direct,traffic,qwen2.5:3b-instruct,5,restricted,passive,0,4,0,,refuted refuted refuted refuted
+direct,traffic,qwen2.5:3b-instruct,5,restricted,counterexample,0,4,0,,refuted refuted refuted refuted
+direct,traffic,qwen2.5:3b-instruct,6,restricted,fixed,0,4,0,,refuted refuted refuted refuted
+direct,traffic,qwen2.5:3b-instruct,6,restricted,passive,0,4,0,,refuted refuted refuted refuted
+direct,traffic,qwen2.5:3b-instruct,6,restricted,counterexample,0,4,0,,refuted refuted refuted refuted
+direct,traffic,qwen2.5:3b-instruct,7,restricted,fixed,0,4,0,,refuted refuted refuted refuted
+direct,traffic,qwen2.5:3b-instruct,7,restricted,passive,0,4,0,,refuted refuted refuted refuted
+direct,traffic,qwen2.5:3b-instruct,7,restricted,counterexample,0,4,0,,refuted refuted refuted refuted
+direct,traffic,qwen2.5:3b-instruct,8,restricted,fixed,0,4,0,,refuted refuted refuted refuted
+direct,traffic,qwen2.5:3b-instruct,8,restricted,passive,0,4,0,,refuted refuted refuted refuted
+direct,traffic,qwen2.5:3b-instruct,8,restricted,counterexample,0,4,0,,refuted refuted refuted refuted
+direct,traffic,qwen2.5:3b-instruct,9,restricted,fixed,0,4,0,,refuted refuted refuted refuted
+direct,traffic,qwen2.5:3b-instruct,9,restricted,passive,0,4,0,,refuted refuted refuted refuted
+direct,traffic,qwen2.5:3b-instruct,9,restricted,counterexample,0,4,0,,refuted refuted refuted refuted
+direct,traffic,qwen2.5:3b-instruct,10,restricted,fixed,0,4,0,,refuted refuted refuted refuted
+direct,traffic,qwen2.5:3b-instruct,10,restricted,passive,0,4,0,,refuted refuted refuted refuted
+direct,traffic,qwen2.5:3b-instruct,10,restricted,counterexample,0,4,0,,refuted refuted refuted refuted
+direct,traffic,qwen2.5:3b-instruct,11,restricted,fixed,0,4,0,,refuted refuted refuted refuted
+direct,traffic,qwen2.5:3b-instruct,11,restricted,passive,0,4,0,,refuted refuted refuted refuted
+direct,traffic,qwen2.5:3b-instruct,11,restricted,counterexample,0,4,0,,refuted refuted refuted refuted
+direct,dig,qwen2.5:7b-instruct,0,broad,fixed,0,4,0,,refuted refuted refuted refuted
+direct,dig,qwen2.5:7b-instruct,0,broad,passive,0,4,0,,refuted refuted refuted refuted
+direct,dig,qwen2.5:7b-instruct,0,broad,counterexample,0,4,0,,refuted refuted refuted refuted
+direct,dig,qwen2.5:7b-instruct,1,broad,fixed,0,4,0,,refuted refuted refuted refuted
+direct,dig,qwen2.5:7b-instruct,1,broad,passive,0,4,0,,refuted refuted refuted refuted
+direct,dig,qwen2.5:7b-instruct,1,broad,counterexample,0,4,0,,refuted refuted refuted refuted
+direct,dig,qwen2.5:7b-instruct,2,broad,fixed,0,4,0,,refuted refuted refuted refuted
+direct,dig,qwen2.5:7b-instruct,2,broad,passive,0,4,0,,refuted refuted refuted refuted
+direct,dig,qwen2.5:7b-instruct,2,broad,counterexample,0,4,0,,refuted refuted refuted refuted
+direct,dig,qwen2.5:7b-instruct,3,broad,fixed,0,4,0,,refuted refuted refuted refuted
+direct,dig,qwen2.5:7b-instruct,3,broad,passive,0,4,0,,refuted refuted refuted refuted
+direct,dig,qwen2.5:7b-instruct,3,broad,counterexample,0,4,0,,refuted refuted refuted refuted
+direct,dig,qwen2.5:7b-instruct,4,broad,fixed,0,4,0,,refuted refuted refuted refuted
+direct,dig,qwen2.5:7b-instruct,4,broad,passive,0,4,0,,refuted refuted refuted refuted
+direct,dig,qwen2.5:7b-instruct,4,broad,counterexample,0,4,0,,refuted refuted refuted refuted
+direct,dig,qwen2.5:7b-instruct,5,broad,fixed,0,4,0,,refuted refuted refuted refuted
+direct,dig,qwen2.5:7b-instruct,5,broad,passive,0,4,0,,refuted refuted refuted refuted
+direct,dig,qwen2.5:7b-instruct,5,broad,counterexample,0,4,0,,refuted refuted refuted refuted
+direct,dig,qwen2.5:7b-instruct,6,broad,fixed,0,4,0,,refuted refuted refuted refuted
+direct,dig,qwen2.5:7b-instruct,6,broad,passive,0,4,0,,refuted refuted refuted refuted
+direct,dig,qwen2.5:7b-instruct,6,broad,counterexample,0,4,0,,refuted refuted refuted refuted
+direct,dig,qwen2.5:7b-instruct,7,broad,fixed,0,4,0,,refuted refuted refuted refuted
+direct,dig,qwen2.5:7b-instruct,7,broad,passive,0,4,0,,refuted refuted refuted refuted
+direct,dig,qwen2.5:7b-instruct,7,broad,counterexample,0,4,0,,refuted refuted refuted refuted
+direct,dig,qwen2.5:7b-instruct,8,broad,fixed,0,4,0,,refuted refuted refuted refuted
+direct,dig,qwen2.5:7b-instruct,8,broad,passive,0,4,0,,refuted refuted refuted refuted
+direct,dig,qwen2.5:7b-instruct,8,broad,counterexample,0,4,0,,refuted refuted refuted refuted
+direct,dig,qwen2.5:7b-instruct,9,broad,fixed,0,4,0,,refuted refuted refuted refuted
+direct,dig,qwen2.5:7b-instruct,9,broad,passive,0,4,0,,refuted refuted refuted refuted
+direct,dig,qwen2.5:7b-instruct,9,broad,counterexample,0,4,0,,refuted refuted refuted refuted
+direct,dig,qwen2.5:7b-instruct,10,broad,fixed,0,4,0,,refuted refuted refuted refuted
+direct,dig,qwen2.5:7b-instruct,10,broad,passive,0,4,0,,refuted refuted refuted refuted
+direct,dig,qwen2.5:7b-instruct,10,broad,counterexample,0,4,0,,refuted refuted refuted refuted
+direct,dig,qwen2.5:7b-instruct,11,broad,fixed,0,4,0,,refuted refuted refuted refuted
+direct,dig,qwen2.5:7b-instruct,11,broad,passive,0,4,0,,refuted refuted refuted refuted
+direct,dig,qwen2.5:7b-instruct,11,broad,counterexample,0,4,0,,refuted refuted refuted refuted
+direct,dig,qwen2.5:7b-instruct,0,restricted,fixed,0,4,0,,refuted refuted refuted refuted
+direct,dig,qwen2.5:7b-instruct,0,restricted,passive,0,4,0,,refuted refuted refuted refuted
+direct,dig,qwen2.5:7b-instruct,0,restricted,counterexample,0,4,0,,refuted refuted refuted refuted
+direct,dig,qwen2.5:7b-instruct,1,restricted,fixed,0,4,0,,refuted refuted refuted refuted
+direct,dig,qwen2.5:7b-instruct,1,restricted,passive,0,4,0,,refuted refuted refuted refuted
+direct,dig,qwen2.5:7b-instruct,1,restricted,counterexample,0,4,0,,refuted refuted refuted refuted
+direct,dig,qwen2.5:7b-instruct,2,restricted,fixed,0,4,0,,refuted refuted refuted refuted
+direct,dig,qwen2.5:7b-instruct,2,restricted,passive,0,4,0,,refuted refuted refuted refuted
+direct,dig,qwen2.5:7b-instruct,2,restricted,counterexample,0,4,0,,refuted refuted refuted refuted
+direct,dig,qwen2.5:7b-instruct,3,restricted,fixed,0,4,0,,refuted refuted refuted refuted
+direct,dig,qwen2.5:7b-instruct,3,restricted,passive,0,4,0,,refuted refuted refuted refuted
+direct,dig,qwen2.5:7b-instruct,3,restricted,counterexample,0,4,0,,refuted refuted refuted refuted
+direct,dig,qwen2.5:7b-instruct,4,restricted,fixed,0,4,0,,refuted refuted refuted refuted
+direct,dig,qwen2.5:7b-instruct,4,restricted,passive,0,4,0,,refuted refuted refuted refuted
+direct,dig,qwen2.5:7b-instruct,4,restricted,counterexample,0,4,0,,refuted refuted refuted refuted
+direct,dig,qwen2.5:7b-instruct,5,restricted,fixed,0,4,0,,refuted refuted refuted refuted
+direct,dig,qwen2.5:7b-instruct,5,restricted,passive,0,4,0,,refuted refuted refuted refuted
+direct,dig,qwen2.5:7b-instruct,5,restricted,counterexample,0,4,0,,refuted refuted refuted refuted
+direct,dig,qwen2.5:7b-instruct,6,restricted,fixed,0,4,0,,refuted refuted refuted refuted
+direct,dig,qwen2.5:7b-instruct,6,restricted,passive,0,4,0,,refuted refuted refuted refuted
+direct,dig,qwen2.5:7b-instruct,6,restricted,counterexample,0,4,0,,refuted refuted refuted refuted
+direct,dig,qwen2.5:7b-instruct,7,restricted,fixed,0,4,0,,refuted refuted refuted refuted
+direct,dig,qwen2.5:7b-instruct,7,restricted,passive,0,4,0,,refuted refuted refuted refuted
+direct,dig,qwen2.5:7b-instruct,7,restricted,counterexample,0,4,0,,refuted refuted refuted refuted
+direct,dig,qwen2.5:7b-instruct,8,restricted,fixed,0,4,0,,refuted refuted refuted refuted
+direct,dig,qwen2.5:7b-instruct,8,restricted,passive,0,4,0,,refuted refuted refuted refuted
+direct,dig,qwen2.5:7b-instruct,8,restricted,counterexample,0,4,0,,refuted refuted refuted refuted
+direct,dig,qwen2.5:7b-instruct,9,restricted,fixed,0,4,0,,refuted refuted refuted refuted
+direct,dig,qwen2.5:7b-instruct,9,restricted,passive,0,4,0,,refuted refuted refuted refuted
+direct,dig,qwen2.5:7b-instruct,9,restricted,counterexample,0,4,0,,refuted refuted refuted refuted
+direct,dig,qwen2.5:7b-instruct,10,restricted,fixed,0,4,0,,refuted refuted refuted refuted
+direct,dig,qwen2.5:7b-instruct,10,restricted,passive,0,4,0,,refuted refuted refuted refuted
+direct,dig,qwen2.5:7b-instruct,10,restricted,counterexample,0,4,0,,refuted refuted refuted refuted
+direct,dig,qwen2.5:7b-instruct,11,restricted,fixed,0,4,0,,refuted refuted refuted refuted
+direct,dig,qwen2.5:7b-instruct,11,restricted,passive,0,4,0,,refuted refuted refuted refuted
+direct,dig,qwen2.5:7b-instruct,11,restricted,counterexample,0,4,0,,refuted refuted refuted refuted
+direct,elastic,qwen2.5:7b-instruct,0,broad,fixed,0,4,0,,refuted refuted refuted refuted
+direct,elastic,qwen2.5:7b-instruct,0,broad,passive,0,4,0,,refuted refuted refuted refuted
+direct,elastic,qwen2.5:7b-instruct,0,broad,counterexample,0,4,0,,refuted refuted refuted refuted
+direct,elastic,qwen2.5:7b-instruct,1,broad,fixed,0,4,0,,refuted refuted refuted refuted
+direct,elastic,qwen2.5:7b-instruct,1,broad,passive,0,4,0,,refuted refuted refuted refuted
+direct,elastic,qwen2.5:7b-instruct,1,broad,counterexample,0,4,0,,refuted refuted refuted refuted
+direct,elastic,qwen2.5:7b-instruct,2,broad,fixed,0,4,0,,refuted refuted refuted refuted
+direct,elastic,qwen2.5:7b-instruct,2,broad,passive,0,4,0,,refuted refuted refuted refuted
+direct,elastic,qwen2.5:7b-instruct,2,broad,counterexample,0,4,0,,refuted refuted refuted refuted
+direct,elastic,qwen2.5:7b-instruct,3,broad,fixed,0,4,0,,refuted refuted refuted refuted
+direct,elastic,qwen2.5:7b-instruct,3,broad,passive,0,4,0,,refuted refuted refuted refuted
+direct,elastic,qwen2.5:7b-instruct,3,broad,counterexample,0,4,0,,refuted refuted refuted refuted
+direct,elastic,qwen2.5:7b-instruct,4,broad,fixed,0,4,0,,refuted refuted refuted refuted
+direct,elastic,qwen2.5:7b-instruct,4,broad,passive,0,4,0,,refuted refuted refuted refuted
+direct,elastic,qwen2.5:7b-instruct,4,broad,counterexample,0,4,0,,refuted refuted refuted refuted
+direct,elastic,qwen2.5:7b-instruct,5,broad,fixed,0,4,0,,refuted refuted refuted refuted
+direct,elastic,qwen2.5:7b-instruct,5,broad,passive,0,4,0,,refuted refuted refuted refuted
+direct,elastic,qwen2.5:7b-instruct,5,broad,counterexample,0,4,0,,refuted refuted refuted refuted
+direct,elastic,qwen2.5:7b-instruct,6,broad,fixed,0,4,0,,refuted refuted refuted refuted
+direct,elastic,qwen2.5:7b-instruct,6,broad,passive,0,4,0,,refuted refuted refuted refuted
+direct,elastic,qwen2.5:7b-instruct,6,broad,counterexample,0,4,0,,refuted refuted refuted refuted
+direct,elastic,qwen2.5:7b-instruct,7,broad,fixed,0,4,0,,refuted refuted refuted refuted
+direct,elastic,qwen2.5:7b-instruct,7,broad,passive,0,4,0,,refuted refuted refuted refuted
+direct,elastic,qwen2.5:7b-instruct,7,broad,counterexample,0,4,0,,refuted refuted refuted refuted
+direct,elastic,qwen2.5:7b-instruct,8,broad,fixed,0,4,0,,refuted refuted refuted refuted
+direct,elastic,qwen2.5:7b-instruct,8,broad,passive,0,4,0,,refuted refuted refuted refuted
+direct,elastic,qwen2.5:7b-instruct,8,broad,counterexample,0,4,0,,refuted refuted refuted refuted
+direct,elastic,qwen2.5:7b-instruct,9,broad,fixed,0,4,0,,refuted refuted refuted refuted
+direct,elastic,qwen2.5:7b-instruct,9,broad,passive,0,4,0,,refuted refuted refuted refuted
+direct,elastic,qwen2.5:7b-instruct,9,broad,counterexample,0,4,0,,refuted refuted refuted refuted
+direct,elastic,qwen2.5:7b-instruct,10,broad,fixed,0,4,0,,refuted refuted refuted refuted
+direct,elastic,qwen2.5:7b-instruct,10,broad,passive,0,4,0,,refuted refuted refuted refuted
+direct,elastic,qwen2.5:7b-instruct,10,broad,counterexample,0,4,0,,refuted refuted refuted refuted
+direct,elastic,qwen2.5:7b-instruct,11,broad,fixed,0,4,0,,refuted refuted refuted refuted
+direct,elastic,qwen2.5:7b-instruct,11,broad,passive,0,4,0,,refuted refuted refuted refuted
+direct,elastic,qwen2.5:7b-instruct,11,broad,counterexample,0,4,0,,refuted refuted refuted refuted
+direct,elastic,qwen2.5:7b-instruct,0,restricted,fixed,0,4,0,,refuted refuted refuted refuted
+direct,elastic,qwen2.5:7b-instruct,0,restricted,passive,0,4,0,,refuted refuted refuted refuted
+direct,elastic,qwen2.5:7b-instruct,0,restricted,counterexample,0,4,0,,refuted refuted refuted refuted
+direct,elastic,qwen2.5:7b-instruct,1,restricted,fixed,0,4,0,,refuted refuted refuted refuted
+direct,elastic,qwen2.5:7b-instruct,1,restricted,passive,0,4,0,,refuted refuted refuted refuted
+direct,elastic,qwen2.5:7b-instruct,1,restricted,counterexample,0,4,0,,refuted refuted refuted refuted
+direct,elastic,qwen2.5:7b-instruct,2,restricted,fixed,0,4,0,,refuted refuted refuted refuted
+direct,elastic,qwen2.5:7b-instruct,2,restricted,passive,0,4,0,,refuted refuted refuted refuted
+direct,elastic,qwen2.5:7b-instruct,2,restricted,counterexample,0,4,0,,refuted refuted refuted refuted
+direct,elastic,qwen2.5:7b-instruct,3,restricted,fixed,0,4,0,,refuted refuted refuted refuted
+direct,elastic,qwen2.5:7b-instruct,3,restricted,passive,0,4,0,,refuted refuted refuted refuted
+direct,elastic,qwen2.5:7b-instruct,3,restricted,counterexample,0,4,0,,refuted refuted refuted refuted
+direct,elastic,qwen2.5:7b-instruct,4,restricted,fixed,0,4,0,,refuted refuted refuted refuted
+direct,elastic,qwen2.5:7b-instruct,4,restricted,passive,0,4,0,,refuted refuted refuted refuted
+direct,elastic,qwen2.5:7b-instruct,4,restricted,counterexample,0,4,0,,refuted refuted refuted refuted
+direct,elastic,qwen2.5:7b-instruct,5,restricted,fixed,0,4,0,,refuted refuted refuted refuted
+direct,elastic,qwen2.5:7b-instruct,5,restricted,passive,0,4,0,,refuted refuted refuted refuted
+direct,elastic,qwen2.5:7b-instruct,5,restricted,counterexample,0,4,0,,refuted refuted refuted refuted
+direct,elastic,qwen2.5:7b-instruct,6,restricted,fixed,0,4,0,,refuted refuted refuted refuted
+direct,elastic,qwen2.5:7b-instruct,6,restricted,passive,0,4,0,,refuted refuted invalid refuted
+direct,elastic,qwen2.5:7b-instruct,6,restricted,counterexample,0,4,0,,refuted invalid refuted refuted
+direct,elastic,qwen2.5:7b-instruct,7,restricted,fixed,0,4,0,,refuted refuted refuted refuted
+direct,elastic,qwen2.5:7b-instruct,7,restricted,passive,0,4,0,,refuted refuted refuted refuted
+direct,elastic,qwen2.5:7b-instruct,7,restricted,counterexample,0,4,0,,refuted refuted refuted refuted
+direct,elastic,qwen2.5:7b-instruct,8,restricted,fixed,0,4,0,,refuted refuted refuted refuted
+direct,elastic,qwen2.5:7b-instruct,8,restricted,passive,0,4,0,,refuted refuted refuted refuted
+direct,elastic,qwen2.5:7b-instruct,8,restricted,counterexample,0,4,0,,refuted refuted refuted refuted
+direct,elastic,qwen2.5:7b-instruct,9,restricted,fixed,0,4,0,,refuted refuted refuted refuted
+direct,elastic,qwen2.5:7b-instruct,9,restricted,passive,0,4,0,,refuted refuted refuted refuted
+direct,elastic,qwen2.5:7b-instruct,9,restricted,counterexample,0,4,0,,refuted refuted refuted refuted
+direct,elastic,qwen2.5:7b-instruct,10,restricted,fixed,0,4,0,,refuted refuted refuted refuted
+direct,elastic,qwen2.5:7b-instruct,10,restricted,passive,0,4,0,,refuted refuted refuted refuted
+direct,elastic,qwen2.5:7b-instruct,10,restricted,counterexample,0,4,0,,refuted refuted refuted refuted
+direct,elastic,qwen2.5:7b-instruct,11,restricted,fixed,0,4,0,,refuted refuted refuted refuted
+direct,elastic,qwen2.5:7b-instruct,11,restricted,passive,0,4,0,,refuted refuted refuted refuted
+direct,elastic,qwen2.5:7b-instruct,11,restricted,counterexample,0,4,0,,refuted refuted refuted refuted
+direct,impact,qwen2.5:7b-instruct,0,broad,fixed,0,4,0,,refuted refuted refuted refuted
+direct,impact,qwen2.5:7b-instruct,0,broad,passive,0,4,0,,refuted refuted refuted refuted
+direct,impact,qwen2.5:7b-instruct,0,broad,counterexample,0,4,0,,refuted refuted refuted refuted
+direct,impact,qwen2.5:7b-instruct,1,broad,fixed,0,4,0,,refuted refuted refuted refuted
+direct,impact,qwen2.5:7b-instruct,1,broad,passive,0,4,0,,refuted refuted refuted refuted
+direct,impact,qwen2.5:7b-instruct,1,broad,counterexample,0,4,0,,refuted refuted refuted refuted
+direct,impact,qwen2.5:7b-instruct,2,broad,fixed,0,4,0,,refuted refuted refuted refuted
+direct,impact,qwen2.5:7b-instruct,2,broad,passive,0,4,0,,refuted refuted refuted refuted
+direct,impact,qwen2.5:7b-instruct,2,broad,counterexample,0,4,0,,refuted refuted refuted refuted
+direct,impact,qwen2.5:7b-instruct,3,broad,fixed,0,4,0,,refuted refuted refuted refuted
+direct,impact,qwen2.5:7b-instruct,3,broad,passive,0,4,0,,refuted invalid refuted refuted
+direct,impact,qwen2.5:7b-instruct,3,broad,counterexample,0,4,0,,refuted invalid refuted invalid
+direct,impact,qwen2.5:7b-instruct,4,broad,fixed,0,4,0,,refuted refuted refuted refuted
+direct,impact,qwen2.5:7b-instruct,4,broad,passive,0,4,0,,refuted refuted refuted refuted
+direct,impact,qwen2.5:7b-instruct,4,broad,counterexample,0,4,0,,refuted refuted refuted refuted
+direct,impact,qwen2.5:7b-instruct,5,broad,fixed,0,4,0,,refuted refuted refuted refuted
+direct,impact,qwen2.5:7b-instruct,5,broad,passive,0,4,0,,refuted refuted refuted refuted
+direct,impact,qwen2.5:7b-instruct,5,broad,counterexample,0,4,0,,refuted refuted refuted refuted
+direct,impact,qwen2.5:7b-instruct,6,broad,fixed,0,4,0,,refuted refuted refuted refuted
+direct,impact,qwen2.5:7b-instruct,6,broad,passive,0,4,0,,refuted refuted refuted refuted
+direct,impact,qwen2.5:7b-instruct,6,broad,counterexample,0,4,0,,refuted refuted refuted refuted
+direct,impact,qwen2.5:7b-instruct,7,broad,fixed,0,4,0,,refuted refuted refuted refuted
+direct,impact,qwen2.5:7b-instruct,7,broad,passive,0,4,0,,refuted refuted refuted refuted
+direct,impact,qwen2.5:7b-instruct,7,broad,counterexample,0,4,0,,refuted refuted refuted invalid
+direct,impact,qwen2.5:7b-instruct,8,broad,fixed,0,4,0,,refuted refuted refuted refuted
+direct,impact,qwen2.5:7b-instruct,8,broad,passive,0,4,0,,refuted refuted refuted refuted
+direct,impact,qwen2.5:7b-instruct,8,broad,counterexample,0,4,0,,refuted refuted refuted refuted
+direct,impact,qwen2.5:7b-instruct,9,broad,fixed,0,4,0,,refuted refuted refuted refuted
+direct,impact,qwen2.5:7b-instruct,9,broad,passive,0,4,0,,refuted refuted refuted refuted
+direct,impact,qwen2.5:7b-instruct,9,broad,counterexample,0,4,0,,refuted refuted refuted refuted
+direct,impact,qwen2.5:7b-instruct,10,broad,fixed,0,4,0,,refuted refuted refuted refuted
+direct,impact,qwen2.5:7b-instruct,10,broad,passive,0,4,0,,refuted refuted refuted refuted
+direct,impact,qwen2.5:7b-instruct,10,broad,counterexample,0,4,0,,refuted refuted refuted refuted
+direct,impact,qwen2.5:7b-instruct,11,broad,fixed,0,4,0,,refuted refuted refuted refuted
+direct,impact,qwen2.5:7b-instruct,11,broad,passive,0,4,0,,refuted refuted refuted refuted
+direct,impact,qwen2.5:7b-instruct,11,broad,counterexample,0,4,0,,refuted refuted refuted refuted
+direct,impact,qwen2.5:7b-instruct,0,restricted,fixed,0,4,0,,refuted refuted refuted refuted
+direct,impact,qwen2.5:7b-instruct,0,restricted,passive,0,4,0,,refuted refuted refuted refuted
+direct,impact,qwen2.5:7b-instruct,0,restricted,counterexample,0,4,0,,refuted refuted refuted refuted
+direct,impact,qwen2.5:7b-instruct,1,restricted,fixed,0,4,0,,refuted refuted refuted refuted
+direct,impact,qwen2.5:7b-instruct,1,restricted,passive,0,4,0,,refuted refuted refuted refuted
+direct,impact,qwen2.5:7b-instruct,1,restricted,counterexample,0,4,0,,refuted refuted refuted refuted
+direct,impact,qwen2.5:7b-instruct,2,restricted,fixed,0,4,0,,refuted refuted refuted refuted
+direct,impact,qwen2.5:7b-instruct,2,restricted,passive,0,4,0,,refuted refuted refuted refuted
+direct,impact,qwen2.5:7b-instruct,2,restricted,counterexample,0,4,0,,refuted refuted refuted refuted
+direct,impact,qwen2.5:7b-instruct,3,restricted,fixed,0,4,0,,refuted refuted refuted refuted
+direct,impact,qwen2.5:7b-instruct,3,restricted,passive,0,4,0,,refuted refuted refuted refuted
+direct,impact,qwen2.5:7b-instruct,3,restricted,counterexample,0,4,0,,refuted refuted refuted refuted
+direct,impact,qwen2.5:7b-instruct,4,restricted,fixed,0,4,0,,refuted refuted refuted refuted
+direct,impact,qwen2.5:7b-instruct,4,restricted,passive,0,4,0,,refuted refuted refuted refuted
+direct,impact,qwen2.5:7b-instruct,4,restricted,counterexample,0,4,0,,refuted refuted refuted refuted
+direct,impact,qwen2.5:7b-instruct,5,restricted,fixed,0,4,0,,refuted refuted refuted refuted
+direct,impact,qwen2.5:7b-instruct,5,restricted,passive,0,4,0,,refuted refuted refuted refuted
+direct,impact,qwen2.5:7b-instruct,5,restricted,counterexample,0,4,0,,refuted refuted refuted refuted
+direct,impact,qwen2.5:7b-instruct,6,restricted,fixed,0,4,0,,refuted refuted refuted refuted
+direct,impact,qwen2.5:7b-instruct,6,restricted,passive,0,4,0,,refuted refuted refuted refuted
+direct,impact,qwen2.5:7b-instruct,6,restricted,counterexample,0,4,0,,refuted refuted refuted refuted
+direct,impact,qwen2.5:7b-instruct,7,restricted,fixed,0,4,0,,refuted refuted refuted refuted
+direct,impact,qwen2.5:7b-instruct,7,restricted,passive,0,4,0,,refuted refuted refuted refuted
+direct,impact,qwen2.5:7b-instruct,7,restricted,counterexample,0,4,0,,refuted refuted refuted refuted
+direct,impact,qwen2.5:7b-instruct,8,restricted,fixed,0,4,0,,refuted refuted refuted refuted
+direct,impact,qwen2.5:7b-instruct,8,restricted,passive,0,4,0,,refuted refuted refuted refuted
+direct,impact,qwen2.5:7b-instruct,8,restricted,counterexample,0,4,0,,refuted refuted refuted refuted
+direct,impact,qwen2.5:7b-instruct,9,restricted,fixed,0,4,0,,refuted refuted refuted refuted
+direct,impact,qwen2.5:7b-instruct,9,restricted,passive,0,4,0,,refuted refuted refuted refuted
+direct,impact,qwen2.5:7b-instruct,9,restricted,counterexample,0,4,0,,refuted refuted refuted refuted
+direct,impact,qwen2.5:7b-instruct,10,restricted,fixed,0,4,0,,refuted refuted refuted refuted
+direct,impact,qwen2.5:7b-instruct,10,restricted,passive,0,4,0,,refuted refuted refuted refuted
+direct,impact,qwen2.5:7b-instruct,10,restricted,counterexample,0,4,0,,refuted refuted refuted refuted
+direct,impact,qwen2.5:7b-instruct,11,restricted,fixed,0,4,0,,refuted refuted refuted refuted
+direct,impact,qwen2.5:7b-instruct,11,restricted,passive,0,4,0,,refuted refuted refuted refuted
+direct,impact,qwen2.5:7b-instruct,11,restricted,counterexample,0,4,0,,refuted refuted refuted refuted
+direct,orbit,qwen2.5:7b-instruct,0,broad,fixed,0,4,0,,refuted refuted refuted refuted
+direct,orbit,qwen2.5:7b-instruct,0,broad,passive,0,4,0,,refuted refuted refuted refuted
+direct,orbit,qwen2.5:7b-instruct,0,broad,counterexample,0,4,0,,refuted refuted refuted refuted
+direct,orbit,qwen2.5:7b-instruct,1,broad,fixed,0,4,0,,refuted refuted refuted refuted
+direct,orbit,qwen2.5:7b-instruct,1,broad,passive,0,4,0,,refuted refuted refuted refuted
+direct,orbit,qwen2.5:7b-instruct,1,broad,counterexample,0,4,0,,refuted refuted refuted refuted
+direct,orbit,qwen2.5:7b-instruct,2,broad,fixed,0,4,0,,refuted refuted refuted refuted
+direct,orbit,qwen2.5:7b-instruct,2,broad,passive,0,4,0,,refuted refuted refuted refuted
+direct,orbit,qwen2.5:7b-instruct,2,broad,counterexample,0,4,0,,refuted refuted refuted refuted
+direct,orbit,qwen2.5:7b-instruct,3,broad,fixed,0,4,0,,refuted refuted refuted refuted
+direct,orbit,qwen2.5:7b-instruct,3,broad,passive,0,4,0,,refuted refuted refuted refuted
+direct,orbit,qwen2.5:7b-instruct,3,broad,counterexample,0,4,0,,refuted refuted refuted refuted
+direct,orbit,qwen2.5:7b-instruct,4,broad,fixed,0,4,0,,refuted refuted refuted refuted
+direct,orbit,qwen2.5:7b-instruct,4,broad,passive,0,4,0,,refuted refuted refuted refuted
+direct,orbit,qwen2.5:7b-instruct,4,broad,counterexample,0,4,0,,refuted refuted refuted refuted
+direct,orbit,qwen2.5:7b-instruct,5,broad,fixed,0,4,0,,refuted refuted refuted refuted
+direct,orbit,qwen2.5:7b-instruct,5,broad,passive,0,4,0,,refuted refuted refuted refuted
+direct,orbit,qwen2.5:7b-instruct,5,broad,counterexample,0,4,0,,refuted refuted refuted refuted
+direct,orbit,qwen2.5:7b-instruct,6,broad,fixed,0,4,0,,refuted refuted refuted refuted
+direct,orbit,qwen2.5:7b-instruct,6,broad,passive,0,4,0,,refuted refuted refuted refuted
+direct,orbit,qwen2.5:7b-instruct,6,broad,counterexample,0,4,0,,refuted refuted refuted refuted
+direct,orbit,qwen2.5:7b-instruct,7,broad,fixed,0,4,0,,refuted refuted refuted refuted
+direct,orbit,qwen2.5:7b-instruct,7,broad,passive,0,4,0,,refuted refuted refuted refuted
+direct,orbit,qwen2.5:7b-instruct,7,broad,counterexample,0,4,0,,refuted refuted refuted refuted
+direct,orbit,qwen2.5:7b-instruct,8,broad,fixed,0,4,0,,refuted refuted refuted refuted
+direct,orbit,qwen2.5:7b-instruct,8,broad,passive,0,4,0,,refuted refuted refuted refuted
+direct,orbit,qwen2.5:7b-instruct,8,broad,counterexample,0,4,0,,refuted refuted refuted refuted
+direct,orbit,qwen2.5:7b-instruct,9,broad,fixed,0,4,0,,refuted refuted refuted refuted
+direct,orbit,qwen2.5:7b-instruct,9,broad,passive,0,4,0,,refuted refuted refuted refuted
+direct,orbit,qwen2.5:7b-instruct,9,broad,counterexample,0,4,0,,refuted refuted refuted refuted
+direct,orbit,qwen2.5:7b-instruct,10,broad,fixed,0,4,0,,refuted refuted refuted refuted
+direct,orbit,qwen2.5:7b-instruct,10,broad,passive,0,4,0,,refuted refuted refuted refuted
+direct,orbit,qwen2.5:7b-instruct,10,broad,counterexample,0,4,0,,refuted refuted refuted refuted
+direct,orbit,qwen2.5:7b-instruct,11,broad,fixed,0,4,0,,refuted refuted refuted refuted
+direct,orbit,qwen2.5:7b-instruct,11,broad,passive,0,4,0,,refuted refuted refuted refuted
+direct,orbit,qwen2.5:7b-instruct,11,broad,counterexample,0,4,0,,refuted refuted refuted refuted
+direct,orbit,qwen2.5:7b-instruct,0,restricted,fixed,0,4,0,,refuted refuted refuted refuted
+direct,orbit,qwen2.5:7b-instruct,0,restricted,passive,0,4,0,,refuted refuted refuted refuted
+direct,orbit,qwen2.5:7b-instruct,0,restricted,counterexample,0,4,0,,refuted refuted refuted refuted
+direct,orbit,qwen2.5:7b-instruct,1,restricted,fixed,0,4,0,,refuted refuted refuted refuted
+direct,orbit,qwen2.5:7b-instruct,1,restricted,passive,0,4,0,,refuted refuted refuted refuted
+direct,orbit,qwen2.5:7b-instruct,1,restricted,counterexample,0,4,0,,refuted refuted refuted refuted
+direct,orbit,qwen2.5:7b-instruct,2,restricted,fixed,0,4,0,,refuted refuted refuted refuted
+direct,orbit,qwen2.5:7b-instruct,2,restricted,passive,0,4,0,,refuted refuted refuted refuted
+direct,orbit,qwen2.5:7b-instruct,2,restricted,counterexample,0,4,0,,refuted refuted refuted refuted
+direct,orbit,qwen2.5:7b-instruct,3,restricted,fixed,0,4,0,,refuted refuted refuted refuted
+direct,orbit,qwen2.5:7b-instruct,3,restricted,passive,0,4,0,,refuted refuted refuted refuted
+direct,orbit,qwen2.5:7b-instruct,3,restricted,counterexample,0,4,0,,refuted refuted refuted refuted
+direct,orbit,qwen2.5:7b-instruct,4,restricted,fixed,0,4,0,,refuted refuted refuted refuted
+direct,orbit,qwen2.5:7b-instruct,4,restricted,passive,0,4,0,,refuted refuted refuted refuted
+direct,orbit,qwen2.5:7b-instruct,4,restricted,counterexample,0,4,0,,refuted refuted refuted refuted
+direct,orbit,qwen2.5:7b-instruct,5,restricted,fixed,0,4,0,,refuted refuted refuted refuted
+direct,orbit,qwen2.5:7b-instruct,5,restricted,passive,0,4,0,,refuted refuted refuted refuted
+direct,orbit,qwen2.5:7b-instruct,5,restricted,counterexample,0,4,0,,refuted refuted refuted refuted
+direct,orbit,qwen2.5:7b-instruct,6,restricted,fixed,0,4,0,,refuted refuted refuted refuted
+direct,orbit,qwen2.5:7b-instruct,6,restricted,passive,0,4,0,,refuted refuted refuted refuted
+direct,orbit,qwen2.5:7b-instruct,6,restricted,counterexample,0,4,0,,refuted refuted refuted refuted
+direct,orbit,qwen2.5:7b-instruct,7,restricted,fixed,0,4,0,,refuted refuted refuted refuted
+direct,orbit,qwen2.5:7b-instruct,7,restricted,passive,0,4,0,,refuted refuted refuted refuted
+direct,orbit,qwen2.5:7b-instruct,7,restricted,counterexample,0,4,0,,refuted refuted refuted refuted
+direct,orbit,qwen2.5:7b-instruct,8,restricted,fixed,0,4,0,,refuted refuted refuted refuted
+direct,orbit,qwen2.5:7b-instruct,8,restricted,passive,0,4,0,,refuted refuted refuted refuted
+direct,orbit,qwen2.5:7b-instruct,8,restricted,counterexample,0,4,0,,refuted refuted refuted refuted
+direct,orbit,qwen2.5:7b-instruct,9,restricted,fixed,0,4,0,,refuted refuted refuted refuted
+direct,orbit,qwen2.5:7b-instruct,9,restricted,passive,0,4,0,,refuted refuted refuted refuted
+direct,orbit,qwen2.5:7b-instruct,9,restricted,counterexample,0,4,0,,refuted refuted refuted refuted
+direct,orbit,qwen2.5:7b-instruct,10,restricted,fixed,0,4,0,,refuted refuted refuted refuted
+direct,orbit,qwen2.5:7b-instruct,10,restricted,passive,0,4,0,,refuted refuted refuted refuted
+direct,orbit,qwen2.5:7b-instruct,10,restricted,counterexample,0,4,0,,refuted refuted refuted refuted
+direct,orbit,qwen2.5:7b-instruct,11,restricted,fixed,0,4,0,,refuted refuted refuted refuted
+direct,orbit,qwen2.5:7b-instruct,11,restricted,passive,0,4,0,,refuted refuted refuted refuted
+direct,orbit,qwen2.5:7b-instruct,11,restricted,counterexample,0,4,0,,refuted refuted refuted refuted
+direct,traffic,qwen2.5:7b-instruct,0,broad,fixed,0,4,0,,refuted refuted refuted refuted
+direct,traffic,qwen2.5:7b-instruct,0,broad,passive,0,4,0,,refuted refuted refuted refuted
+direct,traffic,qwen2.5:7b-instruct,0,broad,counterexample,0,4,0,,refuted refuted refuted refuted
+direct,traffic,qwen2.5:7b-instruct,1,broad,fixed,0,4,0,,refuted refuted refuted refuted
+direct,traffic,qwen2.5:7b-instruct,1,broad,passive,0,4,0,,refuted refuted refuted refuted
+direct,traffic,qwen2.5:7b-instruct,1,broad,counterexample,0,4,0,,refuted refuted refuted refuted
+direct,traffic,qwen2.5:7b-instruct,2,broad,fixed,0,4,0,,refuted refuted refuted refuted
+direct,traffic,qwen2.5:7b-instruct,2,broad,passive,0,4,0,,refuted refuted refuted refuted
+direct,traffic,qwen2.5:7b-instruct,2,broad,counterexample,0,4,0,,refuted refuted refuted refuted
+direct,traffic,qwen2.5:7b-instruct,3,broad,fixed,0,4,0,,refuted refuted refuted refuted
+direct,traffic,qwen2.5:7b-instruct,3,broad,passive,0,4,0,,refuted refuted refuted refuted
+direct,traffic,qwen2.5:7b-instruct,3,broad,counterexample,0,4,0,,refuted refuted refuted refuted
+direct,traffic,qwen2.5:7b-instruct,4,broad,fixed,0,4,0,,refuted refuted refuted refuted
+direct,traffic,qwen2.5:7b-instruct,4,broad,passive,0,4,0,,refuted refuted refuted refuted
+direct,traffic,qwen2.5:7b-instruct,4,broad,counterexample,0,4,0,,refuted refuted refuted refuted
+direct,traffic,qwen2.5:7b-instruct,5,broad,fixed,0,4,0,,refuted refuted refuted refuted
+direct,traffic,qwen2.5:7b-instruct,5,broad,passive,0,4,0,,refuted refuted refuted refuted
+direct,traffic,qwen2.5:7b-instruct,5,broad,counterexample,0,4,0,,refuted refuted refuted refuted
+direct,traffic,qwen2.5:7b-instruct,6,broad,fixed,0,4,0,,refuted refuted refuted refuted
+direct,traffic,qwen2.5:7b-instruct,6,broad,passive,0,4,0,,refuted refuted refuted refuted
+direct,traffic,qwen2.5:7b-instruct,6,broad,counterexample,0,4,0,,refuted refuted refuted refuted
+direct,traffic,qwen2.5:7b-instruct,7,broad,fixed,0,4,0,,refuted refuted refuted refuted
+direct,traffic,qwen2.5:7b-instruct,7,broad,passive,0,4,0,,refuted refuted refuted refuted
+direct,traffic,qwen2.5:7b-instruct,7,broad,counterexample,0,4,0,,refuted refuted refuted refuted
+direct,traffic,qwen2.5:7b-instruct,8,broad,fixed,0,4,0,,refuted refuted refuted refuted
+direct,traffic,qwen2.5:7b-instruct,8,broad,passive,0,4,0,,refuted refuted refuted refuted
+direct,traffic,qwen2.5:7b-instruct,8,broad,counterexample,0,4,0,,refuted refuted refuted refuted
+direct,traffic,qwen2.5:7b-instruct,9,broad,fixed,0,4,0,,refuted refuted refuted refuted
+direct,traffic,qwen2.5:7b-instruct,9,broad,passive,0,4,0,,refuted refuted refuted refuted
+direct,traffic,qwen2.5:7b-instruct,9,broad,counterexample,0,4,0,,refuted refuted refuted refuted
+direct,traffic,qwen2.5:7b-instruct,10,broad,fixed,0,4,0,,refuted refuted refuted refuted
+direct,traffic,qwen2.5:7b-instruct,10,broad,passive,0,4,0,,refuted refuted refuted refuted
+direct,traffic,qwen2.5:7b-instruct,10,broad,counterexample,0,4,0,,refuted refuted refuted refuted
+direct,traffic,qwen2.5:7b-instruct,11,broad,fixed,1,4,0,,refuted refuted refuted verified
+direct,traffic,qwen2.5:7b-instruct,11,broad,passive,1,2,0,,refuted verified
+direct,traffic,qwen2.5:7b-instruct,11,broad,counterexample,0,4,0,,refuted refuted refuted refuted
+direct,traffic,qwen2.5:7b-instruct,0,restricted,fixed,0,4,0,,refuted refuted refuted refuted
+direct,traffic,qwen2.5:7b-instruct,0,restricted,passive,0,4,0,,refuted refuted refuted refuted
+direct,traffic,qwen2.5:7b-instruct,0,restricted,counterexample,0,4,0,,refuted refuted refuted refuted
+direct,traffic,qwen2.5:7b-instruct,1,restricted,fixed,0,4,0,,refuted refuted refuted refuted
+direct,traffic,qwen2.5:7b-instruct,1,restricted,passive,0,4,0,,refuted refuted refuted refuted
+direct,traffic,qwen2.5:7b-instruct,1,restricted,counterexample,0,4,0,,refuted refuted refuted refuted
+direct,traffic,qwen2.5:7b-instruct,2,restricted,fixed,1,1,0,,verified
+direct,traffic,qwen2.5:7b-instruct,2,restricted,passive,1,1,0,,verified
+direct,traffic,qwen2.5:7b-instruct,2,restricted,counterexample,1,1,0,,verified
+direct,traffic,qwen2.5:7b-instruct,3,restricted,fixed,0,4,0,,refuted refuted refuted refuted
+direct,traffic,qwen2.5:7b-instruct,3,restricted,passive,0,4,0,,refuted refuted refuted refuted
+direct,traffic,qwen2.5:7b-instruct,3,restricted,counterexample,0,4,0,,refuted refuted refuted refuted
+direct,traffic,qwen2.5:7b-instruct,4,restricted,fixed,0,4,0,,refuted refuted refuted refuted
+direct,traffic,qwen2.5:7b-instruct,4,restricted,passive,0,4,0,,refuted refuted refuted refuted
+direct,traffic,qwen2.5:7b-instruct,4,restricted,counterexample,0,4,0,,refuted refuted refuted refuted
+direct,traffic,qwen2.5:7b-instruct,5,restricted,fixed,0,4,0,,refuted refuted refuted refuted
+direct,traffic,qwen2.5:7b-instruct,5,restricted,passive,0,4,0,,refuted refuted refuted refuted
+direct,traffic,qwen2.5:7b-instruct,5,restricted,counterexample,0,4,0,,refuted refuted refuted refuted
+direct,traffic,qwen2.5:7b-instruct,6,restricted,fixed,1,1,0,,verified
+direct,traffic,qwen2.5:7b-instruct,6,restricted,passive,1,1,0,,verified
+direct,traffic,qwen2.5:7b-instruct,6,restricted,counterexample,1,1,0,,verified
+direct,traffic,qwen2.5:7b-instruct,7,restricted,fixed,0,4,0,,refuted refuted refuted refuted
+direct,traffic,qwen2.5:7b-instruct,7,restricted,passive,0,4,0,,refuted refuted refuted refuted
+direct,traffic,qwen2.5:7b-instruct,7,restricted,counterexample,0,4,0,,refuted refuted refuted refuted
+direct,traffic,qwen2.5:7b-instruct,8,restricted,fixed,0,4,0,,refuted refuted refuted refuted
+direct,traffic,qwen2.5:7b-instruct,8,restricted,passive,0,4,0,,refuted refuted refuted refuted
+direct,traffic,qwen2.5:7b-instruct,8,restricted,counterexample,0,4,0,,refuted refuted refuted refuted
+direct,traffic,qwen2.5:7b-instruct,9,restricted,fixed,1,1,0,,verified
+direct,traffic,qwen2.5:7b-instruct,9,restricted,passive,1,1,0,,verified
+direct,traffic,qwen2.5:7b-instruct,9,restricted,counterexample,1,1,0,,verified
+direct,traffic,qwen2.5:7b-instruct,10,restricted,fixed,0,4,0,,refuted refuted refuted refuted
+direct,traffic,qwen2.5:7b-instruct,10,restricted,passive,0,4,0,,refuted refuted refuted refuted
+direct,traffic,qwen2.5:7b-instruct,10,restricted,counterexample,0,4,0,,refuted refuted refuted refuted
+direct,traffic,qwen2.5:7b-instruct,11,restricted,fixed,0,4,0,,refuted refuted refuted refuted
+direct,traffic,qwen2.5:7b-instruct,11,restricted,passive,1,2,0,,refuted verified
+direct,traffic,qwen2.5:7b-instruct,11,restricted,counterexample,1,2,0,,refuted verified
+selection,dig,qwen2.5:7b-instruct,0,broad,model,1,2,1,0,refuted verified
+selection,dig,qwen2.5:7b-instruct,0,broad,random,1,2,1,0,refuted verified
+selection,dig,qwen2.5:7b-instruct,0,broad,simple,1,2,1,0,refuted verified
+selection,dig,qwen2.5:7b-instruct,1,broad,model,1,1,0,1,verified
+selection,dig,qwen2.5:7b-instruct,1,broad,random,1,1,0,1,verified
+selection,dig,qwen2.5:7b-instruct,1,broad,simple,1,1,0,1,verified
+selection,dig,qwen2.5:7b-instruct,2,broad,model,1,1,0,1,verified
+selection,dig,qwen2.5:7b-instruct,2,broad,random,1,2,1,1,refuted verified
+selection,dig,qwen2.5:7b-instruct,2,broad,simple,1,1,0,1,verified
+selection,dig,qwen2.5:7b-instruct,3,broad,model,1,1,0,1,verified
+selection,dig,qwen2.5:7b-instruct,3,broad,random,1,1,0,1,verified
+selection,dig,qwen2.5:7b-instruct,3,broad,simple,1,1,0,1,verified
+selection,dig,qwen2.5:7b-instruct,4,broad,model,1,1,0,1,verified
+selection,dig,qwen2.5:7b-instruct,4,broad,random,1,2,1,1,refuted verified
+selection,dig,qwen2.5:7b-instruct,4,broad,simple,1,1,0,1,verified
+selection,dig,qwen2.5:7b-instruct,5,broad,model,1,2,1,0,refuted verified
+selection,dig,qwen2.5:7b-instruct,5,broad,random,1,2,1,0,refuted verified
+selection,dig,qwen2.5:7b-instruct,5,broad,simple,1,2,1,0,refuted verified
+selection,dig,qwen2.5:7b-instruct,6,broad,model,1,2,1,0,refuted verified
+selection,dig,qwen2.5:7b-instruct,6,broad,random,1,2,1,0,refuted verified
+selection,dig,qwen2.5:7b-instruct,6,broad,simple,1,2,1,0,refuted verified
+selection,dig,qwen2.5:7b-instruct,7,broad,model,1,2,1,1,refuted verified
+selection,dig,qwen2.5:7b-instruct,7,broad,random,1,2,1,1,refuted verified
+selection,dig,qwen2.5:7b-instruct,7,broad,simple,1,1,0,1,verified
+selection,dig,qwen2.5:7b-instruct,8,broad,model,1,1,0,1,verified
+selection,dig,qwen2.5:7b-instruct,8,broad,random,1,1,0,1,verified
+selection,dig,qwen2.5:7b-instruct,8,broad,simple,1,1,0,1,verified
+selection,dig,qwen2.5:7b-instruct,9,broad,model,1,1,0,1,verified
+selection,dig,qwen2.5:7b-instruct,9,broad,random,1,2,1,1,refuted verified
+selection,dig,qwen2.5:7b-instruct,9,broad,simple,1,1,0,1,verified
+selection,dig,qwen2.5:7b-instruct,10,broad,model,1,1,0,1,verified
+selection,dig,qwen2.5:7b-instruct,10,broad,random,1,2,1,1,refuted verified
+selection,dig,qwen2.5:7b-instruct,10,broad,simple,1,1,0,1,verified
+selection,dig,qwen2.5:7b-instruct,11,broad,model,1,1,0,1,verified
+selection,dig,qwen2.5:7b-instruct,11,broad,random,1,1,0,1,verified
+selection,dig,qwen2.5:7b-instruct,11,broad,simple,1,1,0,1,verified
+selection,dig,qwen2.5:7b-instruct,0,restricted,model,1,2,1,0,refuted verified
+selection,dig,qwen2.5:7b-instruct,0,restricted,random,1,2,1,0,refuted verified
+selection,dig,qwen2.5:7b-instruct,0,restricted,simple,1,2,1,0,refuted verified
+selection,dig,qwen2.5:7b-instruct,1,restricted,model,1,2,1,0,refuted verified
+selection,dig,qwen2.5:7b-instruct,1,restricted,random,1,2,1,0,refuted verified
+selection,dig,qwen2.5:7b-instruct,1,restricted,simple,1,2,1,0,refuted verified
+selection,dig,qwen2.5:7b-instruct,2,restricted,model,1,2,1,0,refuted verified
+selection,dig,qwen2.5:7b-instruct,2,restricted,random,1,2,1,0,refuted verified
+selection,dig,qwen2.5:7b-instruct,2,restricted,simple,1,2,1,0,refuted verified
+selection,dig,qwen2.5:7b-instruct,3,restricted,model,1,2,1,0,refuted verified
+selection,dig,qwen2.5:7b-instruct,3,restricted,random,1,2,1,0,refuted verified
+selection,dig,qwen2.5:7b-instruct,3,restricted,simple,1,2,1,0,refuted verified
+selection,dig,qwen2.5:7b-instruct,4,restricted,model,1,2,1,0,refuted verified
+selection,dig,qwen2.5:7b-instruct,4,restricted,random,1,2,1,0,refuted verified
+selection,dig,qwen2.5:7b-instruct,4,restricted,simple,1,2,1,0,refuted verified
+selection,dig,qwen2.5:7b-instruct,5,restricted,model,1,2,1,0,refuted verified
+selection,dig,qwen2.5:7b-instruct,5,restricted,random,1,2,1,0,refuted verified
+selection,dig,qwen2.5:7b-instruct,5,restricted,simple,1,2,1,0,refuted verified
+selection,dig,qwen2.5:7b-instruct,6,restricted,model,1,2,1,0,refuted verified
+selection,dig,qwen2.5:7b-instruct,6,restricted,random,1,2,1,0,refuted verified
+selection,dig,qwen2.5:7b-instruct,6,restricted,simple,1,2,1,0,refuted verified
+selection,dig,qwen2.5:7b-instruct,7,restricted,model,1,2,1,0,refuted verified
+selection,dig,qwen2.5:7b-instruct,7,restricted,random,1,2,1,0,refuted verified
+selection,dig,qwen2.5:7b-instruct,7,restricted,simple,1,2,1,0,refuted verified
+selection,dig,qwen2.5:7b-instruct,8,restricted,model,1,2,1,0,refuted verified
+selection,dig,qwen2.5:7b-instruct,8,restricted,random,1,2,1,0,refuted verified
+selection,dig,qwen2.5:7b-instruct,8,restricted,simple,1,2,1,0,refuted verified
+selection,dig,qwen2.5:7b-instruct,9,restricted,model,1,2,1,0,refuted verified
+selection,dig,qwen2.5:7b-instruct,9,restricted,random,1,2,1,0,refuted verified
+selection,dig,qwen2.5:7b-instruct,9,restricted,simple,1,2,1,0,refuted verified
+selection,dig,qwen2.5:7b-instruct,10,restricted,model,1,2,1,0,refuted verified
+selection,dig,qwen2.5:7b-instruct,10,restricted,random,1,2,1,0,refuted verified
+selection,dig,qwen2.5:7b-instruct,10,restricted,simple,1,2,1,0,refuted verified
+selection,dig,qwen2.5:7b-instruct,11,restricted,model,1,2,1,0,refuted verified
+selection,dig,qwen2.5:7b-instruct,11,restricted,random,1,2,1,0,refuted verified
+selection,dig,qwen2.5:7b-instruct,11,restricted,simple,1,2,1,0,refuted verified
+selection,elastic,qwen2.5:7b-instruct,0,broad,model,1,1,0,1,verified
+selection,elastic,qwen2.5:7b-instruct,0,broad,random,1,1,0,1,verified
+selection,elastic,qwen2.5:7b-instruct,0,broad,simple,1,1,0,1,verified
+selection,elastic,qwen2.5:7b-instruct,1,broad,model,1,1,0,1,verified
+selection,elastic,qwen2.5:7b-instruct,1,broad,random,1,1,0,1,verified
+selection,elastic,qwen2.5:7b-instruct,1,broad,simple,1,1,0,1,verified
+selection,elastic,qwen2.5:7b-instruct,2,broad,model,1,1,0,1,verified
+selection,elastic,qwen2.5:7b-instruct,2,broad,random,1,1,0,1,verified
+selection,elastic,qwen2.5:7b-instruct,2,broad,simple,1,1,0,1,verified
+selection,elastic,qwen2.5:7b-instruct,3,broad,model,1,1,0,1,verified
+selection,elastic,qwen2.5:7b-instruct,3,broad,random,1,1,0,1,verified
+selection,elastic,qwen2.5:7b-instruct,3,broad,simple,1,1,0,1,verified
+selection,elastic,qwen2.5:7b-instruct,4,broad,model,1,1,0,1,verified
+selection,elastic,qwen2.5:7b-instruct,4,broad,random,1,1,0,1,verified
+selection,elastic,qwen2.5:7b-instruct,4,broad,simple,1,1,0,1,verified
+selection,elastic,qwen2.5:7b-instruct,5,broad,model,1,1,0,1,verified
+selection,elastic,qwen2.5:7b-instruct,5,broad,random,1,1,0,1,verified
+selection,elastic,qwen2.5:7b-instruct,5,broad,simple,1,1,0,1,verified
+selection,elastic,qwen2.5:7b-instruct,6,broad,model,1,1,0,1,verified
+selection,elastic,qwen2.5:7b-instruct,6,broad,random,1,1,0,1,verified
+selection,elastic,qwen2.5:7b-instruct,6,broad,simple,1,1,0,1,verified
+selection,elastic,qwen2.5:7b-instruct,7,broad,model,1,1,0,1,verified
+selection,elastic,qwen2.5:7b-instruct,7,broad,random,1,1,0,1,verified
+selection,elastic,qwen2.5:7b-instruct,7,broad,simple,1,1,0,1,verified
+selection,elastic,qwen2.5:7b-instruct,8,broad,model,1,2,0,1,refuted verified
+selection,elastic,qwen2.5:7b-instruct,8,broad,random,1,2,0,1,refuted verified
+selection,elastic,qwen2.5:7b-instruct,8,broad,simple,1,1,0,1,verified
+selection,elastic,qwen2.5:7b-instruct,9,broad,model,1,1,0,1,verified
+selection,elastic,qwen2.5:7b-instruct,9,broad,random,1,1,0,1,verified
+selection,elastic,qwen2.5:7b-instruct,9,broad,simple,1,1,0,1,verified
+selection,elastic,qwen2.5:7b-instruct,10,broad,model,1,1,0,1,verified
+selection,elastic,qwen2.5:7b-instruct,10,broad,random,1,2,0,1,refuted verified
+selection,elastic,qwen2.5:7b-instruct,10,broad,simple,1,1,0,1,verified
+selection,elastic,qwen2.5:7b-instruct,11,broad,model,1,1,0,1,verified
+selection,elastic,qwen2.5:7b-instruct,11,broad,random,1,1,0,1,verified
+selection,elastic,qwen2.5:7b-instruct,11,broad,simple,1,1,0,1,verified
+selection,elastic,qwen2.5:7b-instruct,0,restricted,model,1,3,0,1,refuted refuted verified
+selection,elastic,qwen2.5:7b-instruct,0,restricted,random,1,3,0,1,refuted refuted verified
+selection,elastic,qwen2.5:7b-instruct,0,restricted,simple,1,2,0,1,refuted verified
+selection,elastic,qwen2.5:7b-instruct,1,restricted,model,1,1,0,1,verified
+selection,elastic,qwen2.5:7b-instruct,1,restricted,random,1,1,0,1,verified
+selection,elastic,qwen2.5:7b-instruct,1,restricted,simple,1,2,0,1,refuted verified
+selection,elastic,qwen2.5:7b-instruct,2,restricted,model,1,3,0,1,refuted refuted verified
+selection,elastic,qwen2.5:7b-instruct,2,restricted,random,1,3,0,1,refuted refuted verified
+selection,elastic,qwen2.5:7b-instruct,2,restricted,simple,1,2,0,1,refuted verified
+selection,elastic,qwen2.5:7b-instruct,3,restricted,model,1,3,0,1,refuted refuted verified
+selection,elastic,qwen2.5:7b-instruct,3,restricted,random,1,2,0,1,refuted verified
+selection,elastic,qwen2.5:7b-instruct,3,restricted,simple,1,2,0,1,refuted verified
+selection,elastic,qwen2.5:7b-instruct,4,restricted,model,1,2,0,1,refuted verified
+selection,elastic,qwen2.5:7b-instruct,4,restricted,random,1,2,0,1,refuted verified
+selection,elastic,qwen2.5:7b-instruct,4,restricted,simple,1,2,0,1,refuted verified
+selection,elastic,qwen2.5:7b-instruct,5,restricted,model,1,2,0,1,refuted verified
+selection,elastic,qwen2.5:7b-instruct,5,restricted,random,1,1,0,1,verified
+selection,elastic,qwen2.5:7b-instruct,5,restricted,simple,1,2,0,1,refuted verified
+selection,elastic,qwen2.5:7b-instruct,6,restricted,model,1,1,0,1,verified
+selection,elastic,qwen2.5:7b-instruct,6,restricted,random,1,2,0,1,refuted verified
+selection,elastic,qwen2.5:7b-instruct,6,restricted,simple,1,2,0,1,refuted verified
+selection,elastic,qwen2.5:7b-instruct,7,restricted,model,1,3,0,1,refuted refuted verified
+selection,elastic,qwen2.5:7b-instruct,7,restricted,random,1,1,0,1,verified
+selection,elastic,qwen2.5:7b-instruct,7,restricted,simple,1,2,0,1,refuted verified
+selection,elastic,qwen2.5:7b-instruct,8,restricted,model,1,1,0,1,verified
+selection,elastic,qwen2.5:7b-instruct,8,restricted,random,1,2,0,1,refuted verified
+selection,elastic,qwen2.5:7b-instruct,8,restricted,simple,1,2,0,1,refuted verified
+selection,elastic,qwen2.5:7b-instruct,9,restricted,model,1,3,0,1,refuted refuted verified
+selection,elastic,qwen2.5:7b-instruct,9,restricted,random,1,3,0,1,refuted refuted verified
+selection,elastic,qwen2.5:7b-instruct,9,restricted,simple,1,2,0,1,refuted verified
+selection,elastic,qwen2.5:7b-instruct,10,restricted,model,1,2,0,1,refuted verified
+selection,elastic,qwen2.5:7b-instruct,10,restricted,random,1,1,0,1,verified
+selection,elastic,qwen2.5:7b-instruct,10,restricted,simple,1,2,0,1,refuted verified
+selection,elastic,qwen2.5:7b-instruct,11,restricted,model,1,1,0,1,verified
+selection,elastic,qwen2.5:7b-instruct,11,restricted,random,1,1,0,1,verified
+selection,elastic,qwen2.5:7b-instruct,11,restricted,simple,1,2,0,1,refuted verified
+selection,impact,qwen2.5:7b-instruct,0,broad,model,1,1,0,1,verified
+selection,impact,qwen2.5:7b-instruct,0,broad,random,1,2,1,1,refuted verified
+selection,impact,qwen2.5:7b-instruct,0,broad,simple,1,1,0,1,verified
+selection,impact,qwen2.5:7b-instruct,1,broad,model,1,2,1,1,refuted verified
+selection,impact,qwen2.5:7b-instruct,1,broad,random,1,2,1,1,refuted verified
+selection,impact,qwen2.5:7b-instruct,1,broad,simple,1,1,0,1,verified
+selection,impact,qwen2.5:7b-instruct,2,broad,model,1,1,0,1,verified
+selection,impact,qwen2.5:7b-instruct,2,broad,random,1,1,0,1,verified
+selection,impact,qwen2.5:7b-instruct,2,broad,simple,1,1,0,1,verified
+selection,impact,qwen2.5:7b-instruct,3,broad,model,1,2,0,0,refuted verified
+selection,impact,qwen2.5:7b-instruct,3,broad,random,1,3,1,0,refuted refuted verified
+selection,impact,qwen2.5:7b-instruct,3,broad,simple,1,2,0,0,refuted verified
+selection,impact,qwen2.5:7b-instruct,4,broad,model,1,1,0,1,verified
+selection,impact,qwen2.5:7b-instruct,4,broad,random,1,1,0,1,verified
+selection,impact,qwen2.5:7b-instruct,4,broad,simple,1,1,0,1,verified
+selection,impact,qwen2.5:7b-instruct,5,broad,model,1,1,0,1,verified
+selection,impact,qwen2.5:7b-instruct,5,broad,random,1,2,1,1,refuted verified
+selection,impact,qwen2.5:7b-instruct,5,broad,simple,1,1,0,1,verified
+selection,impact,qwen2.5:7b-instruct,6,broad,model,1,1,0,1,verified
+selection,impact,qwen2.5:7b-instruct,6,broad,random,1,2,1,1,refuted verified
+selection,impact,qwen2.5:7b-instruct,6,broad,simple,1,1,0,1,verified
+selection,impact,qwen2.5:7b-instruct,7,broad,model,1,1,0,1,verified
+selection,impact,qwen2.5:7b-instruct,7,broad,random,1,2,1,1,refuted verified
+selection,impact,qwen2.5:7b-instruct,7,broad,simple,1,1,0,1,verified
+selection,impact,qwen2.5:7b-instruct,8,broad,model,1,2,0,0,refuted verified
+selection,impact,qwen2.5:7b-instruct,8,broad,random,1,2,0,0,refuted verified
+selection,impact,qwen2.5:7b-instruct,8,broad,simple,1,2,0,0,refuted verified
+selection,impact,qwen2.5:7b-instruct,9,broad,model,1,2,1,0,refuted verified
+selection,impact,qwen2.5:7b-instruct,9,broad,random,1,2,1,0,refuted verified
+selection,impact,qwen2.5:7b-instruct,9,broad,simple,1,2,1,0,refuted verified
+selection,impact,qwen2.5:7b-instruct,10,broad,model,1,4,1,1,refuted refuted refuted verified
+selection,impact,qwen2.5:7b-instruct,10,broad,random,1,1,0,1,verified
+selection,impact,qwen2.5:7b-instruct,10,broad,simple,1,1,0,1,verified
+selection,impact,qwen2.5:7b-instruct,11,broad,model,1,1,0,1,verified
+selection,impact,qwen2.5:7b-instruct,11,broad,random,1,1,0,1,verified
+selection,impact,qwen2.5:7b-instruct,11,broad,simple,1,1,0,1,verified
+selection,impact,qwen2.5:7b-instruct,0,restricted,model,1,1,0,1,verified
+selection,impact,qwen2.5:7b-instruct,0,restricted,random,1,1,0,1,verified
+selection,impact,qwen2.5:7b-instruct,0,restricted,simple,1,1,0,1,verified
+selection,impact,qwen2.5:7b-instruct,1,restricted,model,1,2,1,1,refuted verified
+selection,impact,qwen2.5:7b-instruct,1,restricted,random,1,1,0,1,verified
+selection,impact,qwen2.5:7b-instruct,1,restricted,simple,1,1,0,1,verified
+selection,impact,qwen2.5:7b-instruct,2,restricted,model,1,1,0,1,verified
+selection,impact,qwen2.5:7b-instruct,2,restricted,random,1,1,0,1,verified
+selection,impact,qwen2.5:7b-instruct,2,restricted,simple,1,2,1,1,refuted verified
+selection,impact,qwen2.5:7b-instruct,3,restricted,model,1,2,1,1,refuted verified
+selection,impact,qwen2.5:7b-instruct,3,restricted,random,1,1,0,1,verified
+selection,impact,qwen2.5:7b-instruct,3,restricted,simple,1,1,0,1,verified
+selection,impact,qwen2.5:7b-instruct,4,restricted,model,1,1,0,1,verified
+selection,impact,qwen2.5:7b-instruct,4,restricted,random,1,1,0,1,verified
+selection,impact,qwen2.5:7b-instruct,4,restricted,simple,1,2,1,1,refuted verified
+selection,impact,qwen2.5:7b-instruct,5,restricted,model,1,2,1,1,refuted verified
+selection,impact,qwen2.5:7b-instruct,5,restricted,random,1,1,0,1,verified
+selection,impact,qwen2.5:7b-instruct,5,restricted,simple,1,1,0,1,verified
+selection,impact,qwen2.5:7b-instruct,6,restricted,model,1,1,0,1,verified
+selection,impact,qwen2.5:7b-instruct,6,restricted,random,1,1,0,1,verified
+selection,impact,qwen2.5:7b-instruct,6,restricted,simple,1,2,1,1,refuted verified
+selection,impact,qwen2.5:7b-instruct,7,restricted,model,1,3,1,1,refuted refuted verified
+selection,impact,qwen2.5:7b-instruct,7,restricted,random,1,2,0,1,refuted verified
+selection,impact,qwen2.5:7b-instruct,7,restricted,simple,1,1,0,1,verified
+selection,impact,qwen2.5:7b-instruct,8,restricted,model,1,2,1,1,refuted verified
+selection,impact,qwen2.5:7b-instruct,8,restricted,random,1,2,1,1,refuted verified
+selection,impact,qwen2.5:7b-instruct,8,restricted,simple,1,1,0,1,verified
+selection,impact,qwen2.5:7b-instruct,9,restricted,model,1,1,0,1,verified
+selection,impact,qwen2.5:7b-instruct,9,restricted,random,1,1,0,1,verified
+selection,impact,qwen2.5:7b-instruct,9,restricted,simple,1,2,1,1,refuted verified
+selection,impact,qwen2.5:7b-instruct,10,restricted,model,1,1,0,1,verified
+selection,impact,qwen2.5:7b-instruct,10,restricted,random,1,2,1,1,refuted verified
+selection,impact,qwen2.5:7b-instruct,10,restricted,simple,1,2,1,1,refuted verified
+selection,impact,qwen2.5:7b-instruct,11,restricted,model,1,1,0,1,verified
+selection,impact,qwen2.5:7b-instruct,11,restricted,random,1,2,1,1,refuted verified
+selection,impact,qwen2.5:7b-instruct,11,restricted,simple,1,2,1,1,refuted verified
+selection,orbit,qwen2.5:7b-instruct,0,broad,model,0,4,0,0,refuted refuted refuted refuted
+selection,orbit,qwen2.5:7b-instruct,0,broad,random,0,4,0,0,refuted refuted refuted refuted
+selection,orbit,qwen2.5:7b-instruct,0,broad,simple,0,4,0,0,refuted refuted refuted refuted
+selection,orbit,qwen2.5:7b-instruct,1,broad,model,1,3,0,0,refuted refuted verified
+selection,orbit,qwen2.5:7b-instruct,1,broad,random,0,4,0,0,refuted refuted refuted refuted
+selection,orbit,qwen2.5:7b-instruct,1,broad,simple,1,3,0,0,refuted refuted verified
+selection,orbit,qwen2.5:7b-instruct,2,broad,model,1,1,0,1,verified
+selection,orbit,qwen2.5:7b-instruct,2,broad,random,0,4,0,1,refuted refuted refuted refuted
+selection,orbit,qwen2.5:7b-instruct,2,broad,simple,1,1,0,1,verified
+selection,orbit,qwen2.5:7b-instruct,3,broad,model,1,3,0,1,refuted refuted verified
+selection,orbit,qwen2.5:7b-instruct,3,broad,random,0,4,0,1,refuted refuted refuted refuted
+selection,orbit,qwen2.5:7b-instruct,3,broad,simple,1,1,0,1,verified
+selection,orbit,qwen2.5:7b-instruct,4,broad,model,1,1,0,1,verified
+selection,orbit,qwen2.5:7b-instruct,4,broad,random,0,4,0,1,refuted refuted refuted refuted
+selection,orbit,qwen2.5:7b-instruct,4,broad,simple,1,1,0,1,verified
+selection,orbit,qwen2.5:7b-instruct,5,broad,model,0,4,0,0,refuted refuted refuted refuted
+selection,orbit,qwen2.5:7b-instruct,5,broad,random,0,4,0,0,refuted refuted refuted refuted
+selection,orbit,qwen2.5:7b-instruct,5,broad,simple,0,4,0,0,refuted refuted refuted refuted
+selection,orbit,qwen2.5:7b-instruct,6,broad,model,0,4,0,0,refuted refuted refuted refuted
+selection,orbit,qwen2.5:7b-instruct,6,broad,random,0,4,0,0,refuted refuted refuted refuted
+selection,orbit,qwen2.5:7b-instruct,6,broad,simple,1,3,0,0,refuted refuted verified
+selection,orbit,qwen2.5:7b-instruct,7,broad,model,0,4,0,0,refuted refuted refuted refuted
+selection,orbit,qwen2.5:7b-instruct,7,broad,random,1,4,0,0,refuted refuted refuted verified
+selection,orbit,qwen2.5:7b-instruct,7,broad,simple,1,3,0,0,refuted refuted verified
+selection,orbit,qwen2.5:7b-instruct,8,broad,model,1,3,0,0,refuted refuted verified
+selection,orbit,qwen2.5:7b-instruct,8,broad,random,0,4,0,0,refuted refuted refuted refuted
+selection,orbit,qwen2.5:7b-instruct,8,broad,simple,1,3,0,0,refuted refuted verified
+selection,orbit,qwen2.5:7b-instruct,9,broad,model,1,2,0,0,refuted verified
+selection,orbit,qwen2.5:7b-instruct,9,broad,random,1,3,0,0,refuted refuted verified
+selection,orbit,qwen2.5:7b-instruct,9,broad,simple,0,4,0,0,refuted refuted refuted refuted
+selection,orbit,qwen2.5:7b-instruct,10,broad,model,1,1,0,1,verified
+selection,orbit,qwen2.5:7b-instruct,10,broad,random,1,3,0,1,refuted refuted verified
+selection,orbit,qwen2.5:7b-instruct,10,broad,simple,1,1,0,1,verified
+selection,orbit,qwen2.5:7b-instruct,11,broad,model,0,4,0,0,refuted refuted refuted refuted
+selection,orbit,qwen2.5:7b-instruct,11,broad,random,0,4,0,0,refuted refuted refuted refuted
+selection,orbit,qwen2.5:7b-instruct,11,broad,simple,0,4,0,0,refuted refuted refuted refuted
+selection,orbit,qwen2.5:7b-instruct,0,restricted,model,1,1,0,1,verified
+selection,orbit,qwen2.5:7b-instruct,0,restricted,random,1,4,0,1,refuted refuted refuted verified
+selection,orbit,qwen2.5:7b-instruct,0,restricted,simple,1,4,0,1,refuted refuted refuted verified
+selection,orbit,qwen2.5:7b-instruct,1,restricted,model,1,2,0,1,refuted verified
+selection,orbit,qwen2.5:7b-instruct,1,restricted,random,0,4,0,1,refuted refuted refuted refuted
+selection,orbit,qwen2.5:7b-instruct,1,restricted,simple,1,3,0,1,refuted refuted verified
+selection,orbit,qwen2.5:7b-instruct,2,restricted,model,0,4,0,1,refuted refuted refuted refuted
+selection,orbit,qwen2.5:7b-instruct,2,restricted,random,1,2,0,1,refuted verified
+selection,orbit,qwen2.5:7b-instruct,2,restricted,simple,1,4,0,1,refuted refuted refuted verified
+selection,orbit,qwen2.5:7b-instruct,3,restricted,model,0,4,0,1,refuted refuted refuted refuted
+selection,orbit,qwen2.5:7b-instruct,3,restricted,random,0,4,0,1,refuted refuted refuted refuted
+selection,orbit,qwen2.5:7b-instruct,3,restricted,simple,1,4,0,1,refuted refuted refuted verified
+selection,orbit,qwen2.5:7b-instruct,4,restricted,model,1,2,0,1,refuted verified
+selection,orbit,qwen2.5:7b-instruct,4,restricted,random,0,4,0,1,refuted refuted refuted refuted
+selection,orbit,qwen2.5:7b-instruct,4,restricted,simple,1,4,0,1,refuted refuted refuted verified
+selection,orbit,qwen2.5:7b-instruct,5,restricted,model,1,4,0,1,refuted refuted refuted verified
+selection,orbit,qwen2.5:7b-instruct,5,restricted,random,0,4,0,1,refuted refuted refuted refuted
+selection,orbit,qwen2.5:7b-instruct,5,restricted,simple,1,4,0,1,refuted refuted refuted verified
+selection,orbit,qwen2.5:7b-instruct,6,restricted,model,1,1,0,1,verified
+selection,orbit,qwen2.5:7b-instruct,6,restricted,random,1,1,0,1,verified
+selection,orbit,qwen2.5:7b-instruct,6,restricted,simple,1,3,0,1,refuted refuted verified
+selection,orbit,qwen2.5:7b-instruct,7,restricted,model,0,4,0,1,refuted refuted refuted refuted
+selection,orbit,qwen2.5:7b-instruct,7,restricted,random,0,4,0,1,refuted refuted refuted refuted
+selection,orbit,qwen2.5:7b-instruct,7,restricted,simple,0,4,0,1,refuted refuted refuted refuted
+selection,orbit,qwen2.5:7b-instruct,8,restricted,model,0,4,0,0,refuted refuted refuted refuted
+selection,orbit,qwen2.5:7b-instruct,8,restricted,random,0,4,0,0,refuted refuted refuted refuted
+selection,orbit,qwen2.5:7b-instruct,8,restricted,simple,0,4,0,0,refuted refuted refuted refuted
+selection,orbit,qwen2.5:7b-instruct,9,restricted,model,1,3,0,1,refuted refuted verified
+selection,orbit,qwen2.5:7b-instruct,9,restricted,random,0,4,0,1,refuted refuted refuted refuted
+selection,orbit,qwen2.5:7b-instruct,9,restricted,simple,1,4,0,1,refuted refuted refuted verified
+selection,orbit,qwen2.5:7b-instruct,10,restricted,model,0,4,0,1,refuted refuted refuted refuted
+selection,orbit,qwen2.5:7b-instruct,10,restricted,random,1,2,0,1,refuted verified
+selection,orbit,qwen2.5:7b-instruct,10,restricted,simple,0,4,0,1,refuted refuted refuted refuted
+selection,orbit,qwen2.5:7b-instruct,11,restricted,model,0,4,0,1,refuted refuted refuted refuted
+selection,orbit,qwen2.5:7b-instruct,11,restricted,random,0,4,0,1,refuted refuted refuted refuted
+selection,orbit,qwen2.5:7b-instruct,11,restricted,simple,1,4,0,1,refuted refuted refuted verified
+selection,traffic,qwen2.5:7b-instruct,0,broad,model,1,2,1,0,refuted verified
+selection,traffic,qwen2.5:7b-instruct,0,broad,random,1,2,1,0,refuted verified
+selection,traffic,qwen2.5:7b-instruct,0,broad,simple,1,2,1,0,refuted verified
+selection,traffic,qwen2.5:7b-instruct,1,broad,model,1,3,1,0,refuted refuted verified
+selection,traffic,qwen2.5:7b-instruct,1,broad,random,1,3,1,0,refuted refuted verified
+selection,traffic,qwen2.5:7b-instruct,1,broad,simple,1,3,1,0,refuted refuted verified
+selection,traffic,qwen2.5:7b-instruct,2,broad,model,1,2,1,0,refuted verified
+selection,traffic,qwen2.5:7b-instruct,2,broad,random,1,2,1,0,refuted verified
+selection,traffic,qwen2.5:7b-instruct,2,broad,simple,1,2,1,0,refuted verified
+selection,traffic,qwen2.5:7b-instruct,3,broad,model,1,3,1,0,refuted refuted verified
+selection,traffic,qwen2.5:7b-instruct,3,broad,random,1,3,1,0,refuted refuted verified
+selection,traffic,qwen2.5:7b-instruct,3,broad,simple,1,3,1,0,refuted refuted verified
+selection,traffic,qwen2.5:7b-instruct,4,broad,model,1,4,1,0,refuted refuted refuted verified
+selection,traffic,qwen2.5:7b-instruct,4,broad,random,1,4,1,0,refuted refuted refuted verified
+selection,traffic,qwen2.5:7b-instruct,4,broad,simple,1,4,1,0,refuted refuted refuted verified
+selection,traffic,qwen2.5:7b-instruct,5,broad,model,1,2,1,0,refuted verified
+selection,traffic,qwen2.5:7b-instruct,5,broad,random,1,2,1,0,refuted verified
+selection,traffic,qwen2.5:7b-instruct,5,broad,simple,1,2,1,0,refuted verified
+selection,traffic,qwen2.5:7b-instruct,6,broad,model,1,2,1,0,refuted verified
+selection,traffic,qwen2.5:7b-instruct,6,broad,random,1,2,1,0,refuted verified
+selection,traffic,qwen2.5:7b-instruct,6,broad,simple,1,2,1,0,refuted verified
+selection,traffic,qwen2.5:7b-instruct,7,broad,model,1,3,1,0,refuted refuted verified
+selection,traffic,qwen2.5:7b-instruct,7,broad,random,1,3,1,0,refuted refuted verified
+selection,traffic,qwen2.5:7b-instruct,7,broad,simple,1,3,1,0,refuted refuted verified
+selection,traffic,qwen2.5:7b-instruct,8,broad,model,1,2,1,0,refuted verified
+selection,traffic,qwen2.5:7b-instruct,8,broad,random,1,2,1,0,refuted verified
+selection,traffic,qwen2.5:7b-instruct,8,broad,simple,1,2,1,0,refuted verified
+selection,traffic,qwen2.5:7b-instruct,9,broad,model,1,2,1,0,refuted verified
+selection,traffic,qwen2.5:7b-instruct,9,broad,random,1,2,1,0,refuted verified
+selection,traffic,qwen2.5:7b-instruct,9,broad,simple,1,2,1,0,refuted verified
+selection,traffic,qwen2.5:7b-instruct,10,broad,model,1,3,1,0,refuted refuted verified
+selection,traffic,qwen2.5:7b-instruct,10,broad,random,1,3,1,0,refuted refuted verified
+selection,traffic,qwen2.5:7b-instruct,10,broad,simple,1,3,1,0,refuted refuted verified
+selection,traffic,qwen2.5:7b-instruct,11,broad,model,1,3,1,0,refuted refuted verified
+selection,traffic,qwen2.5:7b-instruct,11,broad,random,1,3,1,0,refuted refuted verified
+selection,traffic,qwen2.5:7b-instruct,11,broad,simple,1,3,1,0,refuted refuted verified
+selection,traffic,qwen2.5:7b-instruct,0,restricted,model,1,3,1,0,refuted refuted verified
+selection,traffic,qwen2.5:7b-instruct,0,restricted,random,1,3,1,0,refuted refuted verified
+selection,traffic,qwen2.5:7b-instruct,0,restricted,simple,1,3,1,0,refuted refuted verified
+selection,traffic,qwen2.5:7b-instruct,1,restricted,model,1,3,1,0,refuted refuted verified
+selection,traffic,qwen2.5:7b-instruct,1,restricted,random,1,3,1,0,refuted refuted verified
+selection,traffic,qwen2.5:7b-instruct,1,restricted,simple,1,3,1,0,refuted refuted verified
+selection,traffic,qwen2.5:7b-instruct,2,restricted,model,1,2,1,0,refuted verified
+selection,traffic,qwen2.5:7b-instruct,2,restricted,random,1,2,1,0,refuted verified
+selection,traffic,qwen2.5:7b-instruct,2,restricted,simple,1,2,1,0,refuted verified
+selection,traffic,qwen2.5:7b-instruct,3,restricted,model,1,2,1,0,refuted verified
+selection,traffic,qwen2.5:7b-instruct,3,restricted,random,1,2,1,0,refuted verified
+selection,traffic,qwen2.5:7b-instruct,3,restricted,simple,1,2,1,0,refuted verified
+selection,traffic,qwen2.5:7b-instruct,4,restricted,model,1,3,1,0,refuted refuted verified
+selection,traffic,qwen2.5:7b-instruct,4,restricted,random,1,3,1,0,refuted refuted verified
+selection,traffic,qwen2.5:7b-instruct,4,restricted,simple,1,3,1,0,refuted refuted verified
+selection,traffic,qwen2.5:7b-instruct,5,restricted,model,1,3,1,0,refuted refuted verified
+selection,traffic,qwen2.5:7b-instruct,5,restricted,random,1,3,1,0,refuted refuted verified
+selection,traffic,qwen2.5:7b-instruct,5,restricted,simple,1,3,1,0,refuted refuted verified
+selection,traffic,qwen2.5:7b-instruct,6,restricted,model,1,2,1,0,refuted verified
+selection,traffic,qwen2.5:7b-instruct,6,restricted,random,1,2,1,0,refuted verified
+selection,traffic,qwen2.5:7b-instruct,6,restricted,simple,1,2,1,0,refuted verified
+selection,traffic,qwen2.5:7b-instruct,7,restricted,model,1,4,1,0,refuted refuted refuted verified
+selection,traffic,qwen2.5:7b-instruct,7,restricted,random,1,4,1,0,refuted refuted refuted verified
+selection,traffic,qwen2.5:7b-instruct,7,restricted,simple,1,4,1,0,refuted refuted refuted verified
+selection,traffic,qwen2.5:7b-instruct,8,restricted,model,1,2,1,0,refuted verified
+selection,traffic,qwen2.5:7b-instruct,8,restricted,random,1,2,1,0,refuted verified
+selection,traffic,qwen2.5:7b-instruct,8,restricted,simple,1,2,1,0,refuted verified
+selection,traffic,qwen2.5:7b-instruct,9,restricted,model,1,3,1,0,refuted refuted verified
+selection,traffic,qwen2.5:7b-instruct,9,restricted,random,1,3,1,0,refuted refuted verified
+selection,traffic,qwen2.5:7b-instruct,9,restricted,simple,1,3,1,0,refuted refuted verified
+selection,traffic,qwen2.5:7b-instruct,10,restricted,model,1,3,1,0,refuted refuted verified
+selection,traffic,qwen2.5:7b-instruct,10,restricted,random,1,3,1,0,refuted refuted verified
+selection,traffic,qwen2.5:7b-instruct,10,restricted,simple,1,3,1,0,refuted refuted verified
+selection,traffic,qwen2.5:7b-instruct,11,restricted,model,1,2,1,0,refuted verified
+selection,traffic,qwen2.5:7b-instruct,11,restricted,random,1,2,1,0,refuted verified
+selection,traffic,qwen2.5:7b-instruct,11,restricted,simple,1,2,1,0,refuted verified

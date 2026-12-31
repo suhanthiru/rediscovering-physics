@@ -79,12 +79,12 @@ def parse(text, order):
     return primitive(restore)
 
 
-def evaluate(s, answer, order, data):
+def evaluate(s, answer, order, data, oracle=check):
     try:
         law = parse(answer, order)
     except ValueError as error:
         return {"outcome": "invalid", "reason": str(error)}, None
-    result = check(s, law)
+    result = oracle(s, law)
     record = {
         "outcome": result.status,
         "law": list(law),
@@ -97,7 +97,7 @@ def evaluate(s, answer, order, data):
     return record, result.witness
 
 
-def trial(model, s, condition, seed, generate):
+def trial(model, s, condition, seed, generate, oracle=check):
     """A single paired trial. No arm-specific examples in the first turn."""
     data = initial(s, condition, seed)
     order = order_for(s, condition, seed)
@@ -116,7 +116,7 @@ def trial(model, s, condition, seed, generate):
                 reply = generate(body)
                 if turn == 0:
                     common = reply
-            judgment, witness = evaluate(s, reply["response"], order, seen)
+            judgment, witness = evaluate(s, reply["response"], order, seen, oracle)
             item = {
                 "prompt": body["prompt"],
                 "seed": body["options"]["seed"],

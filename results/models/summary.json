@@ -1,0 +1,597 @@
+{
+  "qwen2.5:3b-instruct": {
+    "arms": {
+      "fixed": {
+        "n": 120,
+        "solved": 0,
+        "queries": 480,
+        "outcomes": {
+          "refuted": 478,
+          "invalid": 2
+        },
+        "forced_wins": 0,
+        "solved_by_turn": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "by_task": {
+          "dig": 0,
+          "orbit": 0,
+          "elastic": 0,
+          "impact": 0,
+          "traffic": 0
+        },
+        "by_condition": {
+          "broad": 0,
+          "restricted": 0
+        }
+      },
+      "passive": {
+        "n": 120,
+        "solved": 0,
+        "queries": 480,
+        "outcomes": {
+          "refuted": 475,
+          "invalid": 5
+        },
+        "forced_wins": 0,
+        "solved_by_turn": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "by_task": {
+          "dig": 0,
+          "orbit": 0,
+          "elastic": 0,
+          "impact": 0,
+          "traffic": 0
+        },
+        "by_condition": {
+          "broad": 0,
+          "restricted": 0
+        }
+      },
+      "counterexample": {
+        "n": 120,
+        "solved": 0,
+        "queries": 480,
+        "outcomes": {
+          "refuted": 475,
+          "invalid": 5
+        },
+        "forced_wins": 0,
+        "solved_by_turn": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "by_task": {
+          "dig": 0,
+          "orbit": 0,
+          "elastic": 0,
+          "impact": 0,
+          "traffic": 0
+        },
+        "by_condition": {
+          "broad": 0,
+          "restricted": 0
+        }
+      }
+    },
+    "contrasts": [
+      {
+        "contrast": "counterexample - fixed",
+        "n": 120,
+        "wins": 0,
+        "losses": 0,
+        "diff_pp": 0.0,
+        "p_exact": 1.0,
+        "ci95_pp": [
+          0.0,
+          0.0
+        ],
+        "degenerate": true,
+        "sensitivity_stratified_pp": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "contrast": "counterexample - passive",
+        "n": 120,
+        "wins": 0,
+        "losses": 0,
+        "diff_pp": 0.0,
+        "p_exact": 1.0,
+        "ci95_pp": [
+          0.0,
+          0.0
+        ],
+        "degenerate": true,
+        "sensitivity_stratified_pp": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "contrast": "passive - fixed",
+        "n": 120,
+        "wins": 0,
+        "losses": 0,
+        "diff_pp": 0.0,
+        "p_exact": 1.0,
+        "ci95_pp": [
+          0.0,
+          0.0
+        ],
+        "degenerate": true,
+        "sensitivity_stratified_pp": [
+          0.0,
+          0.0
+        ]
+      }
+    ],
+    "actual_calls": 1200,
+    "generation_s": 165.852750993,
+    "actual_call_outcomes": {
+      "refuted": 1190,
+      "invalid": 10
+    },
+    "fit_seen": 0
+  },
+  "qwen2.5:7b-instruct": {
+    "arms": {
+      "fixed": {
+        "n": 120,
+        "solved": 4,
+        "queries": 471,
+        "outcomes": {
+          "refuted": 467,
+          "verified": 4
+        },
+        "forced_wins": 0,
+        "solved_by_turn": [
+          3,
+          3,
+          3,
+          4
+        ],
+        "by_task": {
+          "dig": 0,
+          "orbit": 0,
+          "elastic": 0,
+          "impact": 0,
+          "traffic": 4
+        },
+        "by_condition": {
+          "broad": 1,
+          "restricted": 3
+        }
+      },
+      "passive": {
+        "n": 120,
+        "solved": 5,
+        "queries": 467,
+        "outcomes": {
+          "refuted": 460,
+          "invalid": 2,
+          "verified": 5
+        },
+        "forced_wins": 0,
+        "solved_by_turn": [
+          3,
+          5,
+          5,
+          5
+        ],
+        "by_task": {
+          "dig": 0,
+          "orbit": 0,
+          "elastic": 0,
+          "impact": 0,
+          "traffic": 5
+        },
+        "by_condition": {
+          "broad": 1,
+          "restricted": 4
+        }
+      },
+      "counterexample": {
+        "n": 120,
+        "solved": 4,
+        "queries": 469,
+        "outcomes": {
+          "refuted": 461,
+          "invalid": 4,
+          "verified": 4
+        },
+        "forced_wins": 0,
+        "solved_by_turn": [
+          3,
+          4,
+          4,
+          4
+        ],
+        "by_task": {
+          "dig": 0,
+          "orbit": 0,
+          "elastic": 0,
+          "impact": 0,
+          "traffic": 4
+        },
+        "by_condition": {
+          "broad": 0,
+          "restricted": 4
+        }
+      }
+    },
+    "contrasts": [
+      {
+        "contrast": "counterexample - fixed",
+        "n": 120,
+        "wins": 1,
+        "losses": 1,
+        "diff_pp": 0.0,
+        "p_exact": 1.0,
+        "ci95_pp": [
+          0.0,
+          0.0
+        ],
+        "degenerate": true,
+        "sensitivity_stratified_pp": [
+          -2.5,
+          2.5
+        ]
+      },
+      {
+        "contrast": "counterexample - passive",
+        "n": 120,
+        "wins": 0,
+        "losses": 1,
+        "diff_pp": -0.8333333333333334,
+        "p_exact": 1.0,
+        "ci95_pp": [
+          -2.5000000000000004,
+          0.0
+        ],
+        "degenerate": false,
+        "sensitivity_stratified_pp": [
+          -2.5,
+          0.0
+        ]
+      },
+      {
+        "contrast": "passive - fixed",
+        "n": 120,
+        "wins": 1,
+        "losses": 0,
+        "diff_pp": 0.8333333333333334,
+        "p_exact": 1.0,
+        "ci95_pp": [
+          0.0,
+          2.5000000000000004
+        ],
+        "degenerate": false,
+        "sensitivity_stratified_pp": [
+          0.0,
+          2.5
+        ]
+      }
+    ],
+    "actual_calls": 1167,
+    "generation_s": 254.993449,
+    "actual_call_outcomes": {
+      "refuted": 1154,
+      "invalid": 6,
+      "verified": 7
+    },
+    "fit_seen": 12
+  },
+  "both": {
+    "arms": {
+      "fixed": {
+        "n": 240,
+        "solved": 4,
+        "queries": 951,
+        "outcomes": {
+          "refuted": 945,
+          "invalid": 2,
+          "verified": 4
+        },
+        "forced_wins": 0,
+        "solved_by_turn": [
+          3,
+          3,
+          3,
+          4
+        ],
+        "by_task": {
+          "dig": 0,
+          "orbit": 0,
+          "elastic": 0,
+          "impact": 0,
+          "traffic": 4
+        },
+        "by_condition": {
+          "broad": 1,
+          "restricted": 3
+        }
+      },
+      "passive": {
+        "n": 240,
+        "solved": 5,
+        "queries": 947,
+        "outcomes": {
+          "refuted": 935,
+          "invalid": 7,
+          "verified": 5
+        },
+        "forced_wins": 0,
+        "solved_by_turn": [
+          3,
+          5,
+          5,
+          5
+        ],
+        "by_task": {
+          "dig": 0,
+          "orbit": 0,
+          "elastic": 0,
+          "impact": 0,
+          "traffic": 5
+        },
+        "by_condition": {
+          "broad": 1,
+          "restricted": 4
+        }
+      },
+      "counterexample": {
+        "n": 240,
+        "solved": 4,
+        "queries": 949,
+        "outcomes": {
+          "refuted": 936,
+          "invalid": 9,
+          "verified": 4
+        },
+        "forced_wins": 0,
+        "solved_by_turn": [
+          3,
+          4,
+          4,
+          4
+        ],
+        "by_task": {
+          "dig": 0,
+          "orbit": 0,
+          "elastic": 0,
+          "impact": 0,
+          "traffic": 4
+        },
+        "by_condition": {
+          "broad": 0,
+          "restricted": 4
+        }
+      }
+    },
+    "contrasts": [
+      {
+        "contrast": "counterexample - fixed",
+        "n": 240,
+        "wins": 1,
+        "losses": 1,
+        "diff_pp": 0.0,
+        "p_exact": 1.0,
+        "ci95_pp": [
+          0.0,
+          0.0
+        ],
+        "degenerate": true,
+        "sensitivity_stratified_pp": [
+          -1.25,
+          1.25
+        ]
+      },
+      {
+        "contrast": "counterexample - passive",
+        "n": 240,
+        "wins": 0,
+        "losses": 1,
+        "diff_pp": -0.4166666666666667,
+        "p_exact": 1.0,
+        "ci95_pp": [
+          -1.2500000000000002,
+          0.0
+        ],
+        "degenerate": false,
+        "sensitivity_stratified_pp": [
+          -1.25,
+          0.0
+        ]
+      },
+      {
+        "contrast": "passive - fixed",
+        "n": 240,
+        "wins": 1,
+        "losses": 0,
+        "diff_pp": 0.4166666666666667,
+        "p_exact": 1.0,
+        "ci95_pp": [
+          0.0,
+          1.2500000000000002
+        ],
+        "degenerate": false,
+        "sensitivity_stratified_pp": [
+          0.0,
+          1.25
+        ]
+      }
+    ],
+    "actual_calls": 2367,
+    "generation_s": 420.846199993,
+    "actual_call_outcomes": {
+      "refuted": 2344,
+      "invalid": 16,
+      "verified": 7
+    },
+    "fit_seen": 12
+  },
+  "selection": {
+    "arms": {
+      "model": {
+        "n": 120,
+        "solved": 109,
+        "queries": 249,
+        "outcomes": {
+          "refuted": 140,
+          "verified": 109
+        },
+        "forced_wins": 48,
+        "solved_by_turn": [
+          42,
+          84,
+          105,
+          109
+        ],
+        "by_task": {
+          "dig": 24,
+          "orbit": 13,
+          "elastic": 24,
+          "impact": 24,
+          "traffic": 24
+        },
+        "by_condition": {
+          "broad": 55,
+          "restricted": 54
+        }
+      },
+      "random": {
+        "n": 120,
+        "solved": 103,
+        "queries": 267,
+        "outcomes": {
+          "refuted": 164,
+          "verified": 103
+        },
+        "forced_wins": 54,
+        "solved_by_turn": [
+          32,
+          82,
+          99,
+          103
+        ],
+        "by_task": {
+          "dig": 24,
+          "orbit": 7,
+          "elastic": 24,
+          "impact": 24,
+          "traffic": 24
+        },
+        "by_condition": {
+          "broad": 51,
+          "restricted": 52
+        }
+      },
+      "simple": {
+        "n": 120,
+        "solved": 113,
+        "queries": 249,
+        "outcomes": {
+          "refuted": 136,
+          "verified": 113
+        },
+        "forced_wins": 46,
+        "solved_by_turn": [
+          40,
+          87,
+          104,
+          113
+        ],
+        "by_task": {
+          "dig": 24,
+          "orbit": 17,
+          "elastic": 24,
+          "impact": 24,
+          "traffic": 24
+        },
+        "by_condition": {
+          "broad": 56,
+          "restricted": 57
+        }
+      }
+    },
+    "contrasts": [
+      {
+        "contrast": "model - random",
+        "n": 120,
+        "wins": 9,
+        "losses": 3,
+        "diff_pp": 5.0,
+        "p_exact": 0.14599609375,
+        "ci95_pp": [
+          -0.8333333333333334,
+          10.000000000000002
+        ],
+        "degenerate": false,
+        "sensitivity_stratified_pp": [
+          0.0,
+          10.0
+        ]
+      },
+      {
+        "contrast": "model - simple",
+        "n": 120,
+        "wins": 1,
+        "losses": 5,
+        "diff_pp": -3.3333333333333335,
+        "p_exact": 0.21875,
+        "ci95_pp": [
+          -6.666666666666667,
+          0.0
+        ],
+        "degenerate": false,
+        "sensitivity_stratified_pp": [
+          -7.5,
+          0.0
+        ]
+      },
+      {
+        "contrast": "random - simple",
+        "n": 120,
+        "wins": 2,
+        "losses": 12,
+        "diff_pp": -8.333333333333334,
+        "p_exact": 0.012939453125,
+        "ci95_pp": [
+          -13.333333333333334,
+          -3.3333333333333335
+        ],
+        "degenerate": false,
+        "sensitivity_stratified_pp": [
+          -13.333333333333334,
+          -3.3333333333333335
+        ]
+      }
+    ],
+    "first_menu": {
+      "contains_law": 69,
+      "solved_at_1": {
+        "model": 42,
+        "random": 32,
+        "simple": 40
+      },
+      "solved_by_4": {
+        "model": 64,
+        "random": 59,
+        "simple": 67
+      }
+    },
+    "actual_calls": 201,
+    "generation_s": 24.111824996
+  }
+}

@@ -66,7 +66,7 @@ def restore(row, order):
     return primitive(original)
 
 
-def run(s, condition, seed, chooser, propose):
+def run(s, condition, seed, chooser, propose, oracle=check):
     data = initial(s, condition, seed)
     order = order_for(s, condition, seed)
     rng = Random(f"choose/{s.name}/{condition}/{seed}")
@@ -108,7 +108,7 @@ def run(s, condition, seed, chooser, propose):
         law = restore(menu[choice], order)
         if any(o.residual(law) for o in data):
             raise AssertionError("menu candidate failed a visible observation")
-        result = check(s, law)
+        result = oracle(s, law)
         row.update(choice=choice, law=list(law), outcome=result.status)
         if result.status == "verified":
             break
@@ -119,8 +119,11 @@ def run(s, condition, seed, chooser, propose):
     return turns
 
 
-def episode(s, condition, seed, propose):
-    arms = {chooser: run(s, condition, seed, chooser, propose) for chooser in CHOOSERS}
+def episode(s, condition, seed, propose, oracle=check):
+    arms = {
+        chooser: run(s, condition, seed, chooser, propose, oracle)
+        for chooser in CHOOSERS
+    }
     order = order_for(s, condition, seed)
     first = arms["simple"][0]["menu"]
     return {
