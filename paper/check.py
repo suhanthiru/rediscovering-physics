@@ -11,7 +11,7 @@ from .layout import PDF
 
 def pages(path):
     pdf = PdfReader(path)
-    if len(pdf.pages) != 9:
+    if len(pdf.pages) != 11:
         raise ValueError("unexpected page count")
     for page in pdf.pages:
         yield (
@@ -30,7 +30,7 @@ def main():
         ):
             if old != new:
                 raise ValueError(f"Rebuild page {i} with python -m paper.build")
-        print("All nine pages agree.")
+        print("All eleven pages agree.")
 
 
 if __name__ == "__main__":

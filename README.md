@@ -6,7 +6,7 @@
 kinetic energy is conserved. One well-chosen collision breaks the pattern.
 Can an exact learner use that information? Can a language model?
 
-[Read the nine-page study](paper/Rediscovering-Physics.pdf)
+[Read the 11-page study](paper/Rediscovering-Physics.pdf)
  · [Download the offline notebook](https://github.com/suhanthiru/rediscovering-physics/raw/refs/heads/main/docs/index.html)
  · [Inspect proofs](Physics/)
  · [Browse the evidence](results/README.md)

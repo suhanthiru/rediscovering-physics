@@ -1,6 +1,6 @@
 # What can a counterexample teach?
 
-[Read the nine-page report](Rediscovering-Physics.pdf) ·
+[Read the 11-page report](Rediscovering-Physics.pdf) ·
 [Original design](../PROTOCOL.md) · [Evidence map](../results/README.md)
 
 The paper starts from a collision in which two velocities become one.
@@ -29,6 +29,7 @@ destinations independently of PDF compression and container metadata.
 | 5 | Did the model benefit from a counterexample or an algebra tool? |
 | 6–7 | What happens with noise, grid simulation and a JPL ephemeris? |
 | 8–9 | What supports the claims and what is left open? |
+| 10–11 | What did the small dictionaries miss, and how do we prove it? |
 
 The study is a technical project, without peer review or a claim of
 algorithmic priority. OpenAI Codex assisted with code, proofs,

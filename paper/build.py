@@ -4,6 +4,7 @@ from fractions import Fraction as Q
 
 import numpy as np
 
+from .appendix import expansion, ring_laws
 from .figures import collision, data, gains, orbital, table, traffic
 from .layout import GITHUB, INK, MUTED, PDF, TEAL, Page, X
 
@@ -440,7 +441,7 @@ def references(p):
         "For every system, a finite set of admissible transitions certifies a lower bound on row rank. SymPy matches polynomial coefficients or exhausts all 64 configurations, and Z3 searches for violations of the basis over the specified domain. Independent valid vectors and independent rows add up to the dictionary width. This proves completeness in the supplied space."
     )
     p.paragraph(
-        "Lean checks eight rational classifications, ten identities and composition results, three bounds and four orbital witnesses. The generator emits ordinary Lean proofs. Review the formal statements as well as the kernel result. The specifications share modeling choices, and a mistake in those choices can survive every proof."
+        "Lean checks eight rational classifications, ten identities and composition results, three bounds, four orbital witnesses and eleven results on the six-cell automata. Review the formal statements as well as the kernel result. The specifications share modeling choices, and a mistake in those choices can survive every proof."
     )
     p.heading("Reproduce without a GPU")
     p.table(
@@ -521,6 +522,8 @@ def main(path=PDF):
         ephemerides,
         methods,
         references,
+        ring_laws,
+        expansion,
     ]:
         section(page)
     page.save()
