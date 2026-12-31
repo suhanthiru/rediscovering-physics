@@ -34,3 +34,5 @@ and their readable expressions.
 - [Excavation](terrain/README.md) tests a ledger law on independent
   height differences. [Orbits](ephemeris/README.md) checks the projected
   angular-momentum law on an external numerical source. Both replay offline.
+- [Expanded dictionaries](expanded/README.md) classify 36 feature sets
+  and all 64 states of the automata. Use `python -m discovery.expanded`.

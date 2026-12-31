@@ -35,6 +35,7 @@ jobs:
       - name: Reject proofs with undeclared dependencies
         run: |
           set -euo pipefail
-          lake env lean Audit.lean | tee audit.txt
-          test "$(grep -c '^.Physics\.' audit.txt)" = 25
-          ! grep -E 'sorryAx|ofReduceBool|ofReduceNat' audit.txt
+          mkdir -p build
+          lake env lean Audit.lean | tee build/audit.txt
+          lake env lean --run AuditTraffic.lean > build/traffic.csv
+          python3 tools/check_lean.py

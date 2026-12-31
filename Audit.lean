@@ -25,3 +25,14 @@ import Physics
 #print axioms Physics.reject_earth_1e_7
 #print axioms Physics.reject_emb_1e_12
 #print axioms Physics.reject_emb_1e_7
+#print axioms Physics.Ring.key_preserved
+#print axioms Physics.Ring.reaches_representative
+#print axioms Physics.Ring.open_drains
+#print axioms Physics.Ring.walk_const
+#print axioms Physics.Ring.classify
+#print axioms Physics.Ring.classify_open
+#print axioms Physics.Ring.quartic_identity
+#print axioms Physics.Ring.pair_complete
+#print axioms Physics.Ring.classify_pair
+#print axioms Physics.Ring.no_quadratic_separator
+#print axioms Physics.Ring.cubic_separator

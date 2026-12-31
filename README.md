@@ -28,6 +28,7 @@ The notebook runs offline.
 | [Algebra tool follow-up](FOLLOWUP.md) | 7B solved 109/120, a sparsity rule 113/120, random choice 103/120. | The tool does much of the work. Qwen’s last choice was forced in 48 wins. |
 | [Excavation transfer](results/terrain/README.md) | 2,400 simulated digs. Mean error on 480 held-out steps rose to 22.74 mL after rounding heights to 1 mm. | A scalar balance checks volume, without establishing where material moved. |
 | [Orbital transfer](results/ephemeris/README.md) | 7,308 vectors from JPL Horizons. Two dates suffice to reject exact constancy at each chosen tolerance. | A theorem for a central kick and drift need not describe a multi-body ephemeris. |
+| [Larger dictionaries](results/expanded/README.md) | A cubic law distinguishes two equal-count traffic configurations. No conserved quadratic can separate this pair. | Lean classifies every observable on the six-site ring by particle count and one cubic. |
 
 The endpoints differ. Regression must recover the **entire invariant
 space**, including zero-dimensional controls. The model must propose
@@ -73,8 +74,20 @@ The [rank certificates](results/certificates/) give independent admissible
 steps and universally valid laws whose dimensions sum to d. SymPy
 matches polynomial coefficients or checks all 64 configurations.
 [Lean 4](Physics/Complete/) proves eight rational classifications.
-The [proof audit](Audit.lean) covers 25 theorems including exact defects,
-rollout composition, flux cancellation and four orbital contradictions.
+The [proof audit](Audit.lean) covers 36 theorems including exact defects,
+rollout composition, flux cancellation, four orbital contradictions
+and an [all-functions classification](Physics/Traffic.lean).
+
+## A law the original search missed
+
+The two states `100100` and `101000` each contain two cars. One repeats
+after three ticks and one after six. On this specific ring, the sum of
+occupied opposite pairs, consecutive triples and alternating triples
+is a conserved cubic. Together with particle count, it distinguishes
+all nine recurrent components. With the boundary open every state
+empties within eleven steps. See the [argument, proof and exact rank
+sweep](results/expanded/README.md). This is a follow-up to the frozen
+benchmark, with a separate [analysis plan](DICTIONARIES.md).
 
 ## Reproduce without a GPU
 
@@ -84,6 +97,7 @@ python -m discovery.archive      # replay 2,568 stored generations and their ver
 python -m discovery.analysis     # rebuild paired estimates and intervals
 python -m discovery.terrain      # rescore the archived heightmap measurements
 python -m discovery.ephemeris    # check all orbital intervals and real-valued witnesses
+python -m discovery.expanded     # classify 36 larger expression sets and all traffic states
 lake build                       # Lean 4.24.0, Std only
 lake env lean Audit.lean
 ```
