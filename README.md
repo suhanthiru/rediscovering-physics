@@ -67,7 +67,10 @@ vector, ask whether an allowed step changes the proposed quantity.
 - **Unknown** stops the exact search. It gives no evidence for a law.
 
 For initial rank r, dictionary width d and true dimension k, exactly
-d−r−k refutations suffice. This is a count of observations. The
+d−r−k refutations suffice. The [general Lean proof](Physics/Progress.lean)
+constructs the one-dimensional reduction, removes redundant rows and
+proves that no shorter list of legal observations has the same kernel.
+This is a count of observations. The
 verifier has privileged access to the transition rule, and a solver
 query can cost far more than drawing a row.
 
@@ -75,7 +78,7 @@ The [rank certificates](results/certificates/) give independent admissible
 steps and universally valid laws whose dimensions sum to d. SymPy
 matches polynomial coefficients or checks all 64 configurations.
 [Lean 4](Physics/Complete/) proves eight rational classifications.
-The [proof audit](Audit.lean) covers 36 theorems including exact defects,
+The [proof audit](Audit.lean) covers 62 theorems including exact defects,
 rollout composition, flux cancellation, four orbital contradictions
 and an [all-functions classification](Physics/Traffic.lean).
 

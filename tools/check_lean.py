@@ -23,7 +23,7 @@ for line in (base / "build/audit.txt").read_text(encoding="utf8").splitlines():
     if name in seen or (axioms and not set(axioms.split(", ")) <= allowed):
         raise ValueError(line)
     seen.add(name)
-if seen != targets or len(seen) != 36:
+if seen != targets or len(seen) != 62:
     raise ValueError("unexpected list of theorem dependencies")
 
 with (base / "results/expanded/states.csv").open(encoding="utf8") as f:
