@@ -15,6 +15,7 @@ dependencies = [
 
 [project.optional-dependencies]
 test = ["pytest>=8", "hypothesis>=6"]
+web = ["playwright==1.60.0"]
 report = ["matplotlib==3.10.3", "scipy==1.15.3", "reportlab==4.4.2", "pypdf>=5,<7"]
 
 [tool.setuptools]

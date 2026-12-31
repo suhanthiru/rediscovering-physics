@@ -1,0 +1,284 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Rediscovering Physics · Experiment notebook</title>
+    <style>
+      @@style.css@@
+    </style>
+  </head>
+  <body>
+    <header>
+      <div class="wrap header">
+        <a class="brand" href="#lab"
+          ><svg aria-hidden="true" viewBox="0 0 44 44" width="40" height="40">
+            <g fill="none" stroke="currentColor" stroke-width="1.65">
+              <ellipse
+                cx="22"
+                cy="22"
+                rx="20"
+                ry="9"
+                transform="rotate(-38 22 22)"
+              />
+              <ellipse
+                cx="22"
+                cy="22"
+                rx="20"
+                ry="9"
+                transform="rotate(38 22 22)"
+              />
+            </g>
+            <circle cx="22" cy="22" r="3.5" fill="currentColor" />
+            <circle cx="37" cy="11" r="3" fill="#b54f27" /></svg
+          >Rediscovering Physics</a
+        >
+        <nav aria-label="Experiments">
+          <a href="#lab">Test a law</a><a href="#model">Model challenge</a
+          ><a href="#sky">Orbit data</a>
+        </nav>
+        <a
+          class="paper"
+          href="https://github.com/suhanthiru/rediscovering-physics/blob/main/paper/Rediscovering-Physics.pdf"
+          >Read the report ↗</a
+        >
+      </div>
+    </header>
+    <main class="wrap">
+      <noscript
+        >This notebook needs JavaScript. The PDF and archived data are available
+        in the project repository.</noscript
+      >
+      <section id="lab">
+        <div class="headline">
+          <div>
+            <div class="meta">
+              Experiment 01 &nbsp; / &nbsp; Exact arithmetic
+            </div>
+            <h1>What stays constant?</h1>
+            <p>
+              Four observations can fit a false law. Pick an expression, then
+              look for a step that breaks it.
+            </p>
+          </div>
+          <label>System<select id="task"></select></label>
+        </div>
+        <div class="labgrid">
+          <article class="hyp">
+            <div class="row">
+              <h2>Proposed law</h2>
+              <button class="text" id="edit">Edit coefficients</button>
+            </div>
+            <div class="equation" id="formula"></div>
+            <div class="presets" id="presets"></div>
+            <div hidden id="editor">
+              <div id="fields"></div>
+              <small>Each integer coefficient ranges from −99 to 99.</small>
+            </div>
+            <hr />
+            <div class="row">
+              <h3>Initial observations</h3>
+              <span id="match"></span>
+            </div>
+            <div id="samples"></div>
+            <p id="initialInfo"></p>
+            <button id="check" class="action">
+              Find a counterexample <span>→</span>
+            </button>
+          </article>
+          <article class="evidence">
+            <div class="row">
+              <span id="step" class="meta"></span><span id="outcome"></span>
+            </div>
+            <div id="drawing"></div>
+            <div id="levels"></div>
+            <div id="explanation" aria-live="polite"></div>
+          </article>
+        </div>
+        <details>
+          <summary>
+            Why can a finite check settle a universal claim here?
+          </summary>
+          <p id="rank"></p>
+          <p>
+            Each run evaluates your coefficients with exact integer fractions. A
+            single nonzero change refutes them. The independent rows in the
+            certificate have rank d−k, leaving exactly k free directions. Lean
+            checks a classification of all rational laws in the chosen
+            dictionary. These k proven directions therefore span the entire
+            remaining space. A vector passing every independent row is in that
+            space.
+          </p>
+          <p>
+            The page uses archived rows and rank certificates. It never asks a
+            language model for a verdict. Z3 runs in the Python project, and the
+            browser works offline.
+          </p>
+          <div class="row">
+            <a id="certificate" href="#">Rank certificate ↗</a
+            ><a id="proof" href="#">Lean classification ↗</a>
+          </div>
+        </details>
+      </section>
+      <section id="model" hidden>
+        <div class="headline">
+          <div>
+            <div class="meta">
+              Experiment 02 &nbsp; / &nbsp; First-round replay
+            </div>
+            <h1>Choose a law before the model</h1>
+            <p>
+              Every option fits these exact changes. Which will survive a new
+              transition?
+            </p>
+          </div>
+          <div class="pager">
+            <button id="previous" aria-label="Previous trial">←</button
+            ><label>Trial<select id="trial"></select></label
+            ><button id="next" aria-label="Next trial">→</button>
+          </div>
+        </div>
+        <div class="labgrid modelgrid">
+          <article>
+            <h2>Data shown to Qwen</h2>
+            <p class="help">
+              Each column shows one transition. The anonymous features run
+              down the rows, in the same order as each proposal.
+            </p>
+            <div class="scroll" id="changes"></div>
+            <div id="choices"></div>
+          </article>
+          <article class="evidence">
+            <div class="meta">First proposal &nbsp; / &nbsp; 7B Instruct</div>
+            <div id="reveal" aria-live="polite"></div>
+            <hr />
+            <h2>After four proposals</h2>
+            <p class="help">
+              Verified at least one law across 120 matched trials with the same
+              algebra tool.
+            </p>
+            <div class="bar">
+              <span>Sparse rule</span><i style="--value:94.17%"></i><b>113</b>
+            </div>
+            <div class="bar">
+              <span>Qwen 7B</span><i style="--value:90.83%"></i><b>109</b>
+            </div>
+            <div class="bar">
+              <span>Random</span><i style="--value:85.83%"></i><b>103</b>
+            </div>
+            <p class="help">
+              The sparse rule prefers the fewest nonzero coefficients, then the
+              smallest sum of absolute values. In 48 of Qwen’s wins the final
+              choice was forced.
+            </p>
+            <a
+              href="https://github.com/suhanthiru/rediscovering-physics/tree/main/results/models"
+              >Inspect the generations ↗</a
+            >
+          </article>
+        </div>
+      </section>
+      <section id="sky" hidden>
+        <div class="headline">
+          <div>
+            <div class="meta">
+              Experiment 03 &nbsp; / &nbsp; NASA/JPL Horizons · DE441
+            </div>
+            <h1>One law, two orbits</h1>
+            <p>
+              Does projected angular momentum stay constant in a decade of
+              numerical ephemerides?
+            </p>
+          </div>
+          <label
+            >Moving body<select id="target">
+              <option value="earth">Earth center</option>
+              <option value="emb">Earth–Moon barycenter</option>
+            </select></label
+          >
+        </div>
+        <article>
+          <div class="row">
+            <h2>Deviation from the mean</h2>
+            <span id="skyValue"></span>
+          </div>
+          <div id="curve"></div>
+          <div class="row" id="scrub">
+            <button id="earlier" aria-label="Previous date">←</button
+            ><input
+              type="range"
+              min="0"
+              max="3653"
+              id="epoch"
+              value="0"
+              aria-label="Daily TDB epoch"
+            /><button id="later" aria-label="Next date">→</button>
+          </div>
+          <p class="help">
+            Each point is the ecliptic-normal component L = x vᵧ − y vₓ relative
+            to its mean, in parts per million. The vertical scale changes with
+            the target.
+          </p>
+        </article>
+        <div class="skygrid">
+          <div>
+            <h2>Can rounding explain the change?</h2>
+            <p>
+              Give each in-plane coordinate an independent tolerance in au for
+              positions and au/day for velocities. Two dates with disjoint
+              ranges rule out a constant level. The tolerances are choices for
+              this test, separate from JPL uncertainty estimates.
+            </p>
+            <label
+              >Component tolerance<select id="radius">
+                <option value="1e-7">10⁻⁷</option>
+                <option value="1e-12">10⁻¹²</option>
+              </select></label
+            >
+          </div>
+          <article class="evidence">
+            <div class="meta">Two-date witness</div>
+            <div id="bounds"></div>
+            <a
+              href="https://github.com/suhanthiru/rediscovering-physics/blob/main/Physics/Ephemeris.lean"
+              >See the rational proof ↗</a
+            >
+          </article>
+        </div>
+        <details>
+          <summary>Frame, source and scope</summary>
+          <p>
+            Geometric vectors from the Sun, ecliptic J2000. One sample per day
+            at midnight TDB from 2015 through 2025-01-01, inclusive. The dates
+            come from
+            <a href="https://ssd.jpl.nasa.gov/horizons/">NASA/JPL Horizons</a>,
+            targets 399 and 3. Screen values are rounded for display. Exact
+            rational bounds are in the
+            <a
+              href="https://github.com/suhanthiru/rediscovering-physics/tree/main/results/ephemeris"
+              >archive</a
+            >.
+          </p>
+          <p>
+            Overlapping intervals would allow an independently chosen point at
+            each date. They would not establish a feasible orbit. Failure here
+            does not contradict the theorem for a specified central kick and
+            drift.
+          </p>
+        </details>
+      </section>
+    </main>
+    <footer class="wrap row">
+      <span>Local experiment notebook &nbsp; / &nbsp; Suhanraj Thirumal</span
+      ><a href="https://github.com/suhanthiru/rediscovering-physics"
+        >Code and evidence ↗</a
+      >
+    </footer>
+    <script>
+      "use strict";
+      const DATA = @@data@@;
+      @@exact.js@@
+      @@lab.js@@
+    </script>
+  </body>
+</html>

@@ -1,35 +1,109 @@
 # Rediscovering Physics
 
-Could a few examples convince a model that velocity is conserved in orbit?
-They could if every observation was a stretch of free flight.
+[![Proofs and replay](https://github.com/suhanthiru/rediscovering-physics/actions/workflows/check.yml/badge.svg)](https://github.com/suhanthiru/rediscovering-physics/actions/workflows/check.yml)
 
-This experiment gives a learner exact observations from four simulators.
-A separate verifier can either refute a proposed conservation law with one
-concrete transition or certify the identity for the specified step. The
-central comparison is whether that refutation teaches the learner more
-than another random observation.
+**What can a counterexample teach?** Four elastic collisions suggest
+kinetic energy is conserved. One well-chosen collision breaks the pattern.
+Can an exact learner use that information? Can a language model?
 
-The [prospective protocol](PROTOCOL.md) fixes the systems, baselines, outcomes
-and budget before collecting model responses.
+[Read the nine-page study](paper/Rediscovering-Physics.pdf)
+ · [Download the offline notebook](https://github.com/suhanthiru/rediscovering-physics/raw/refs/heads/main/docs/index.html)
+ · [Inspect proofs](Physics/)
+ · [Browse the evidence](results/README.md)
 
-## Try one discovery
+[![A proposed kinetic-energy law fits four collisions. A fifth collision with no rebound changes twice the energy from 2 to 4/3.](docs/experiment.png)](demo/README.md)
+
+Open [docs/index.html](docs/index.html) locally. Change the coefficients,
+try a different system, choose from the same candidates as Qwen, or inspect
+a pair of NASA/JPL dates that cannot share one angular-momentum level.
+The notebook runs offline.
+
+## Findings
+
+| Comparison | Outcome | Interpretation |
+|---|---|---|
+| [Exact regression](results/symbolic/recovery.csv) | 512/512 full spaces recovered with Z3 feedback, 484/512 with random rows, 25/512 from the initial observations | A refutation of a fitted vector increases the observed rank by exactly one. |
+| [Finite-state analysis](results/symbolic/traffic-exact.csv) | All 28 random misses came from traffic. The exact expected count is 30.29. | Counting subspaces compresses 2⁶⁰ broad histories into at most 1,467 final spaces. |
+| [Direct model proposals](results/models/README.md) | Counterexamples and fixed inputs each solved 0/120 with Qwen 3B and 4/120 with 7B. | Only 12 of 2,367 calls even fit the displayed rows. |
+| [Algebra tool follow-up](FOLLOWUP.md) | 7B solved 109/120, a sparsity rule 113/120, random choice 103/120. | The tool does much of the work. Qwen’s last choice was forced in 48 wins. |
+| [Excavation transfer](results/terrain/README.md) | 2,400 simulated digs. Mean error on 480 held-out steps rose to 22.74 mL after rounding heights to 1 mm. | A scalar balance checks volume, without establishing where material moved. |
+| [Orbital transfer](results/ephemeris/README.md) | 7,308 vectors from JPL Horizons. Two dates suffice to reject exact constancy at each chosen tolerance. | A theorem for a central kick and drift need not describe a multi-body ephemeris. |
+
+The endpoints differ. Regression must recover the **entire invariant
+space**, including zero-dimensional controls. The model must propose
+**one verified law** on a positive system within four turns.
+No experiment infers unrestricted laws from field measurements.
+
+## Start with one collision
+
+Use Python 3.12 from a fresh environment in the project root.
 
 ```sh
 python -m pip install -e ".[test]"
-python -m discovery impact
+python -m discovery impact --condition restricted --seed 0
 python -m discovery orbit --json
 python -m pytest -q
 ```
 
-The restricted impact sample contains only elastic collisions. A quadratic
-quantity passes all four observations. Z3 can refute it using two incoming
-velocities and a coefficient of restitution. The simulator replays that
-point using center-of-mass coordinates. Adding its feature differences
-leaves one independent invariant, total momentum.
+In the impact example, the incoming velocities are 0 and −1, and the
+two masses are 1 and 2. At zero restitution both leave at −2/3.
+Twice the kinetic energy falls by 2/3. Momentum stays at −2.
+The [concrete simulator](discovery/systems.py) uses the center of
+mass, while the [Z3 encoding](discovery/verifier.py) uses impulse.
 
-Each refutation eliminates at least one dimension. When an entire null-space
-basis verifies, linearity certifies every vector in its span. This guarantee
-is relative to the supplied features and one-step model.
+## How the proof works
 
-Read the [concrete systems](discovery/systems.py), the separate [SMT
-encoding](discovery/verifier.py), or the [synthesis loop](discovery/search.py).
+An observation is a feature difference Δφ. Fit rational coefficients
+c from the homogeneous equations c · Δφ = 0. For each fitted basis
+vector, ask whether an allowed step changes the proposed quantity.
+
+- **SAT** gives an input. Replay it concretely and require a nonzero
+  residual. The new row cannot be in the old row span.
+- **UNSAT** verifies the candidate in the encoded domain. If a whole
+  basis verifies, linearity gives every combination. All genuine laws
+  are in the fitted space because every included row is admissible.
+- **Unknown** stops the exact search. It gives no evidence for a law.
+
+For initial rank r, dictionary width d and true dimension k, exactly
+d−r−k refutations suffice. This is a count of observations. The
+verifier has privileged access to the transition rule, and a solver
+query can cost far more than drawing a row.
+
+The [rank certificates](results/certificates/) give independent admissible
+steps and universally valid laws whose dimensions sum to d. SymPy
+matches polynomial coefficients or checks all 64 configurations.
+[Lean 4](Physics/Complete/) proves eight rational classifications.
+The [proof audit](Audit.lean) covers 25 theorems including exact defects,
+rollout composition, flux cancellation and four orbital contradictions.
+
+## Reproduce without a GPU
+
+```sh
+python -m discovery.audit        # reconstruct all 512 trials with SymPy
+python -m discovery.archive      # replay 2,568 stored generations and their verdicts
+python -m discovery.analysis     # rebuild paired estimates and intervals
+python -m discovery.terrain      # rescore the archived heightmap measurements
+python -m discovery.ephemeris    # check all orbital intervals and real-valued witnesses
+lake build                       # Lean 4.24.0, Std only
+lake env lean Audit.lean
+```
+
+See [all experiment commands](results/README.md), [notebook tests](demo/README.md)
+and [PDF build instructions](paper/README.md). The raw files preserve
+misses, malformed responses, shuffles, seeds and witnesses. Model
+regeneration requires compatible weights. Auditing uses recorded answers.
+
+## Study record and limitations
+
+The [original design](PROTOCOL.md) and [inference decisions](INFERENCE.md)
+precede the direct model runs. [Menu selection](FOLLOWUP.md) was planned
+after the 3B result. The [orbital plan](TRANSFER.md) predates the external
+data download. The model comparison has just twelve seed blocks, and all
+direct successes occur on one system. The tests support no broad claim
+about agent performance. Noise can remove the exact null space even when
+estimated directions remain useful. See [all noise trials](results/symbolic/noise.csv).
+
+This is an independent, AI-assisted technical study. OpenAI Codex helped
+with implementation, proofs, experiments, writing and analysis. The report
+discusses prior work on invariant inference and conservation laws. It has
+not undergone peer review.
