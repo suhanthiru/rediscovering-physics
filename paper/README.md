@@ -25,7 +25,7 @@ destinations independently of PDF compression and container metadata.
 | Pages | Question |
 |---|---|
 | 1–2 | Which statements count as conservation laws? |
-| 3–4 | How many independent observations are needed? |
+| 3–4 | How many independent observations are needed? See the [Lean proof](../Physics/Progress.lean) and [worked collision](../Physics/Worked.lean). |
 | 5 | Did the model benefit from a counterexample or an algebra tool? |
 | 6–7 | What happens with noise, grid simulation and a JPL ephemeris? |
 | 8–9 | What supports the claims and what is left open? |

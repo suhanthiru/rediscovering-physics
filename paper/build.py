@@ -16,6 +16,7 @@ def opening(p):
             ("Repository", GITHUB),
             ("Study plan", "PROTOCOL.md"),
             ("Evidence index", "results/README.md"),
+            ("Collision proof", "Physics/Worked.lean"),
         ],
     )
     p.text(X, p.y + 29, "Rediscovering Physics", "h", 29, INK)
@@ -117,6 +118,7 @@ def proof(p):
             ("Learner", "discovery/search.py"),
             ("Replay", "discovery/audit.py"),
             ("All 512 trials", "results/symbolic/recovery.csv"),
+            ("Proposition 1 in Lean", "Physics/Progress.lean"),
         ],
     )
     p.title("Each refutation raises rank by one")
@@ -135,7 +137,7 @@ def proof(p):
         "Proof. Every observed row annihilates every true law. A refuting row has nonzero dot product with a vector in the current kernel. It cannot lie in the observed row span, so rank rises by exactly one. If a basis passes, linearity verifies its span. The two inclusions force equality. At termination rank is d−k. A single additional observation can raise rank by at most one. □"
     )
     p.paragraph(
-        "The guarantee concerns information per observed row. An oracle sees the transition rule and can spend substantial computation finding a witness. Any method able to select independent rows would match the rank gain."
+        "Lean checks both bounds for arbitrary finite rational dictionaries. In Figure 1, d = 6, r = 4 and k = 1. One more observation is necessary and sufficient. The oracle sees the transition rule and may spend substantial time finding that row."
     )
     p.heading("Paired results at equal observation budgets")
     rows = table("symbolic/recovery.csv")
@@ -441,7 +443,7 @@ def references(p):
         "For every system, a finite set of admissible transitions certifies a lower bound on row rank. SymPy matches polynomial coefficients or exhausts all 64 configurations, and Z3 searches for violations of the basis over the specified domain. Independent valid vectors and independent rows add up to the dictionary width. This proves completeness in the supplied space."
     )
     p.paragraph(
-        "Lean checks eight rational classifications, ten identities and composition results, three bounds, four orbital witnesses and eleven results on the six-cell automata. Review the formal statements as well as the kernel result. The specifications share modeling choices, and a mistake in those choices can survive every proof."
+        "Lean checks Proposition 1, the worked collision, eight dictionary classifications, physical identities, four orbital witnesses and the six-cell results. The audit checks the dependencies of all 70 named theorems and lemmas. The formal specifications still share modeling choices. A mistake in those choices can survive every proof."
     )
     p.heading("Reproduce without a GPU")
     p.table(

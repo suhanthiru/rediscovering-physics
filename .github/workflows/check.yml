@@ -38,4 +38,5 @@ jobs:
           mkdir -p build
           lake env lean Audit.lean | tee build/audit.txt
           lake env lean --run AuditTraffic.lean > build/traffic.csv
+          lake env lean --run AuditWorked.lean > build/worked.csv
           python3 tools/check_lean.py

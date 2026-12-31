@@ -50,6 +50,9 @@ python -m pytest -q
 In the impact example, the incoming velocities are 0 and −1, and the
 two masses are 1 and 2. At zero restitution both leave at −2/3.
 Twice the kinetic energy falls by 2/3. Momentum stays at −2.
+The [worked Lean proof](Physics/Worked.lean) certifies the four
+initial rows, the refutation and the entire surviving space. Its five
+rows and two proposed laws are checked against the archived trial.
 The [concrete simulator](discovery/systems.py) uses the center of
 mass, while the [Z3 encoding](discovery/verifier.py) uses impulse.
 
@@ -78,9 +81,11 @@ The [rank certificates](results/certificates/) give independent admissible
 steps and universally valid laws whose dimensions sum to d. SymPy
 matches polynomial coefficients or checks all 64 configurations.
 [Lean 4](Physics/Complete/) proves eight rational classifications.
-The [proof audit](Audit.lean) covers 62 theorems including exact defects,
+The [proof audit](Audit.lean) covers 70 theorems and supporting lemmas including exact defects,
 rollout composition, flux cancellation, four orbital contradictions
 and an [all-functions classification](Physics/Traffic.lean).
+For a short explanation of the formal claims and what the checker still
+trusts, see the [proof guide](Physics/README.md).
 
 ## A law the original search missed
 

@@ -62,3 +62,11 @@ import Physics
 #print axioms Physics.Progress.full_dim
 #print axioms Physics.Progress.optimal
 #print axioms Physics.Progress.cost
+#print axioms Physics.Worked.restricted
+#print axioms Physics.Worked.energy_fits
+#print axioms Physics.Worked.residual
+#print axioms Physics.Worked.counterexample
+#print axioms Physics.Worked.momentum_law
+#print axioms Physics.Worked.surviving_shape
+#print axioms Physics.Worked.fitted
+#print axioms Physics.Worked.one_is_optimal
